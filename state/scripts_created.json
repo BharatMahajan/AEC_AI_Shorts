@@ -4332,5 +4332,34 @@
     "published_at": "2026-11-28T12:09:16.248866+00:00",
     "duration_seconds": 56.18,
     "perf": {}
+  },
+  {
+    "date": "2026-11-28",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:clash-aware mep layout",
+    "title": "AI-Powered Clash-Aware MEP Layout",
+    "title_variants": [
+      "Eliminate MEP Clashes with AI Routing",
+      "Smart MEP Layout: No More Clashes!",
+      "Revolutionize MEP Design with AI"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual MEP routing is a labyrinth of spatial constraints, constant revisions, and time-consuming clash detection cycles.",
+      "Traditional methods mean endless iterations, costing valuable project time and resources.",
+      "But revolutionary AI is changing this. Introducing **clash-aware MEP layout**, a groundbreaking capability in modern design tools.",
+      "This isn't just automated routing; it's *intelligent* routing.",
+      "Using sophisticated algorithms, AI-powered MEP routing tools can analyze your architectural and structural models in real-time.",
+      "It understands spatial allowances, preferred zones, and system priorities, autonomously generating optimal ductwork, piping, and conduit paths that inherently avoid interference.",
+      "This means significant gains. Projects using these features report accelerating their initial routing design by up to 50%, drastically reducing RFI counts related to spatial coordination, and virtually eliminating major clashes at the design stage.",
+      "Think less time in Navisworks, more time innovating. Ready to upgrade your MEP workflow?",
+      "Explore AI-powered MEP routing solutions. What's been your experience with design automation? Let us know in the comments!"
+    ],
+    "narration": "What if you could eliminate 90% of your MEP coordination clashes *before* they even appear on a clash report? Manual MEP routing is a labyrinth of spatial constraints, constant revisions, and time-consuming clash detection cycles. Traditional methods mean endless iterations, costing valuable project time and resources. But revolutionary AI is changing this. Introducing **clash-aware MEP layout**, a groundbreaking capability in modern design tools. This isn't just automated routing; it's *intelligent* routing. Using sophisticated algorithms, AI-powered MEP routing tools can analyze your architectural and structural models in real-time. It understands spatial allowances, preferred zones, and system priorities, autonomously generating optimal ductwork, piping, and conduit paths that inherently avoid interference. This means significant gains. Projects using these features report accelerating their initial routing design by up to 50%, drastically reducing RFI counts related to spatial coordination, and virtually eliminating major clashes at the design stage. Think less time in Navisworks, more time innovating. Ready to upgrade your MEP workflow? Explore AI-powered MEP routing solutions. What's been your experience with design automation? Let us know in the comments!",
+    "video_id": "5pziN1YfvaI",
+    "url": "https://youtu.be/5pziN1YfvaI",
+    "published_at": "2026-11-28T22:12:23.200193+00:00",
+    "duration_seconds": 72.77,
+    "perf": {}
   }
 ]
