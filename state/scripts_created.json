@@ -4361,5 +4361,41 @@
     "published_at": "2026-11-28T22:12:23.200193+00:00",
     "duration_seconds": 72.77,
     "perf": {}
+  },
+  {
+    "date": "2026-11-29",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:ml schedule risk forecasting",
+    "title": "AI Predicting Your Project Schedule Risks",
+    "title_variants": [
+      "Future-Proofing Schedules with AI",
+      "Leveraging AI for P6 Schedule Forecasts",
+      "Unlock Predictive Power: ML for Project Schedules"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "AEC engineers know managing complex project schedules in Primavera P6 is tough.",
+      "Traditional methods, while robust, often rely on static historical data and intuition, missing evolving risks.",
+      "What if your schedule could actively predict its own potential pitfalls, weeks or months ahead?",
+      "Enter Machine Learning schedule risk forecasting.",
+      "This AI integrates directly with your Primavera P6 data.",
+      "It analyzes thousands of past schedules, change orders, resource availability, and subcontractor performance.",
+      "It learns complex interdependencies, identifying specific activities or sequences with the highest probability of delay or cost impact,",
+      "beyond just the critical path.",
+      "Imagine P6 proactively highlighting future choke points.",
+      "The AI\u2019s probabilistic models generate precise risk scores for each activity,",
+      "providing actionable insights to mitigate issues before they escalate.",
+      "This enables proactive resource reallocation or procurement adjustments based on objective, data-driven foresight.",
+      "Companies adopting this are reducing schedule overruns by up to 15-20%.",
+      "Stop reacting. Start preventing.",
+      "Learn how ML schedule risk forecasting can transform your project controls.",
+      "Visit our site."
+    ],
+    "narration": "What if your project schedule could tell you exactly where it's most likely to fail, before it even happens!? AEC engineers know managing complex project schedules in Primavera P6 is tough. Traditional methods, while robust, often rely on static historical data and intuition, missing evolving risks. What if your schedule could actively predict its own potential pitfalls, weeks or months ahead? Enter Machine Learning schedule risk forecasting. This AI integrates directly with your Primavera P6 data. It analyzes thousands of past schedules, change orders, resource availability, and subcontractor performance. It learns complex interdependencies, identifying specific activities or sequences with the highest probability of delay or cost impact, beyond just the critical path. Imagine P6 proactively highlighting future choke points. The AI\u2019s probabilistic models generate precise risk scores for each activity, providing actionable insights to mitigate issues before they escalate. This enables proactive resource reallocation or procurement adjustments based on objective, data-driven foresight. Companies adopting this are reducing schedule overruns by up to 15-20%. Stop reacting. Start preventing. Learn how ML schedule risk forecasting can transform your project controls. Visit our site.",
+    "video_id": "i16G6o7Vnao",
+    "url": "https://youtu.be/i16G6o7Vnao",
+    "published_at": "2026-11-29T12:22:53.573044+00:00",
+    "duration_seconds": 74.52,
+    "perf": {}
   }
 ]
