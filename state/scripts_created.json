@@ -4397,5 +4397,34 @@
     "published_at": "2026-11-29T12:22:53.573044+00:00",
     "duration_seconds": 74.52,
     "perf": {}
+  },
+  {
+    "date": "2026-11-29",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:earned-value anomaly detection",
+    "title": "AI for Primavera P6: Earned-Value Anomaly Detection",
+    "title_variants": [
+      "Catching EVM Deviations with AI",
+      "Proactive Project Control with AI & P6"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Imagine a world where project control issues are flagged *before* they become critical.",
+      "Traditional earned-value management is powerful, but manually sifting data for anomalies is time-consuming and error-prone.",
+      "Now, AI is transforming this with advanced earned-value anomaly detection.",
+      "Think of an AI engine seamlessly integrating with your Primavera P6 data.",
+      "It continuously analyzes EVM metrics like CPI, SPI, and EAC against historical trends, identifying deviations.",
+      "Unlike simple variance analysis, AI distinguishes true anomalies from normal fluctuations, even in dynamic environments.",
+      "This means detecting subtle, critical shifts\u2014like an unexplained dip in SPI or an anomalous jump in ACWP\u2014up to 70% faster than manual methods.",
+      "Teams react proactively, mitigating delays or budget overruns weeks earlier, potentially saving hundreds of thousands on large projects.",
+      "It's proactive, intelligent oversight, empowering project managers with unparalleled visibility.",
+      "Ready to elevate your project controls? Explore AI-powered anomaly detection for your next project."
+    ],
+    "narration": "What if your project schedule could tell you *before* a problem spiraled out of control? Imagine a world where project control issues are flagged *before* they become critical. Traditional earned-value management is powerful, but manually sifting data for anomalies is time-consuming and error-prone. Now, AI is transforming this with advanced earned-value anomaly detection. Think of an AI engine seamlessly integrating with your Primavera P6 data. It continuously analyzes EVM metrics like CPI, SPI, and EAC against historical trends, identifying deviations. Unlike simple variance analysis, AI distinguishes true anomalies from normal fluctuations, even in dynamic environments. This means detecting subtle, critical shifts\u2014like an unexplained dip in SPI or an anomalous jump in ACWP\u2014up to 70% faster than manual methods. Teams react proactively, mitigating delays or budget overruns weeks earlier, potentially saving hundreds of thousands on large projects. It's proactive, intelligent oversight, empowering project managers with unparalleled visibility. Ready to elevate your project controls? Explore AI-powered anomaly detection for your next project.",
+    "video_id": "lztdZGidpXU",
+    "url": "https://youtu.be/lztdZGidpXU",
+    "published_at": "2026-11-29T22:13:43.066368+00:00",
+    "duration_seconds": 66.02,
+    "perf": {}
   }
 ]
