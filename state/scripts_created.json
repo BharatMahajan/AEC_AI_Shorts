@@ -4426,5 +4426,30 @@
     "published_at": "2026-11-29T22:13:43.066368+00:00",
     "duration_seconds": 66.02,
     "perf": {}
+  },
+  {
+    "date": "2026-11-30",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:equipment-utilization tracking",
+    "title": "Boost Site Efficiency with AI Equipment Tracking",
+    "title_variants": [
+      "AI for Heavy Equipment Utilization",
+      "Computer Vision for Optimal Equipment Use",
+      "Maximize Site Assets with AI"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Are your heavy equipment assets truly pulling their weight on site? Are excavators or loaders spending too much time idle, impacting project schedules and budgets?",
+      "Leverage AI-driven computer vision for precise equipment-utilization tracking. This isn't just GPS; it's advanced video analytics using existing site cameras to autonomously monitor every machine.",
+      "AI models process real-time video, recognizing equipment and operational status \u2013 actively working, transporting, or waiting. This provides granular data on actual working hours versus idle time.",
+      "Firms report reducing idle time by 15-20%, translating to significant fuel savings and optimized deployment. Imagine adjusting schedules based on precise utilization insights.",
+      "Maximize investment, improve site efficiency, and reduce costly overruns. Ready to transform site operations? Optimize heavy equipment utilization today!"
+    ],
+    "narration": "Are your heavy equipment assets truly pulling their weight on site? Are your heavy equipment assets truly pulling their weight on site? Are excavators or loaders spending too much time idle, impacting project schedules and budgets? Leverage AI-driven computer vision for precise equipment-utilization tracking. This isn't just GPS; it's advanced video analytics using existing site cameras to autonomously monitor every machine. AI models process real-time video, recognizing equipment and operational status \u2013 actively working, transporting, or waiting. This provides granular data on actual working hours versus idle time. Firms report reducing idle time by 15-20%, translating to significant fuel savings and optimized deployment. Imagine adjusting schedules based on precise utilization insights. Maximize investment, improve site efficiency, and reduce costly overruns. Ready to transform site operations? Optimize heavy equipment utilization today!",
+    "video_id": "pfz8RPSeDXo",
+    "url": "https://youtu.be/pfz8RPSeDXo",
+    "published_at": "2026-11-30T14:12:47.787330+00:00",
+    "duration_seconds": 60.77,
+    "perf": {}
   }
 ]
