@@ -4451,5 +4451,31 @@
     "published_at": "2026-11-30T14:12:47.787330+00:00",
     "duration_seconds": 60.77,
     "perf": {}
+  },
+  {
+    "date": "2026-12-01",
+    "bucket": "coordination_clash",
+    "feature_fingerprint": "coordination_clash:ml-prioritized clash detection",
+    "title": "AI Clash Prioritization in AEC",
+    "title_variants": [
+      "Smart Clash Detection for Engineers",
+      "Navisworks AI: Focus on Critical Clashes"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Imagine: You're running clash detection in Navisworks, and suddenly, you're not just overwhelmed by thousands of hits.",
+      "Instead, an AI analyzes each clash, predicting its severity based on historical project data, discipline interactions, and constructability impacts.",
+      "This isn't just automated grouping; it's machine learning-prioritized clash detection.",
+      "The system intelligently flags the structural-MEP interferences with high RFI potential, or the critical path schedule impacts, pushing them to the top of your review list.",
+      "This means your team focuses on resolving critical issues first, accelerating decision-making.",
+      "We're talking about reducing total clash review time by up to 30%, minimizing costly reworks in the field.",
+      "Curious how this intelligence could transform your coordination workflows? Dive deeper into AI-powered AEC solutions."
+    ],
+    "narration": "What if your clash detection could tell you which issues truly mattered? Imagine: You're running clash detection in Navisworks, and suddenly, you're not just overwhelmed by thousands of hits. Instead, an AI analyzes each clash, predicting its severity based on historical project data, discipline interactions, and constructability impacts. This isn't just automated grouping; it's machine learning-prioritized clash detection. The system intelligently flags the structural-MEP interferences with high RFI potential, or the critical path schedule impacts, pushing them to the top of your review list. This means your team focuses on resolving critical issues first, accelerating decision-making. We're talking about reducing total clash review time by up to 30%, minimizing costly reworks in the field. Curious how this intelligence could transform your coordination workflows? Dive deeper into AI-powered AEC solutions.",
+    "video_id": "CiA-3YgFfNQ",
+    "url": "https://youtu.be/CiA-3YgFfNQ",
+    "published_at": "2026-12-01T05:59:05.682597+00:00",
+    "duration_seconds": 55.75,
+    "perf": {}
   }
 ]
