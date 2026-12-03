@@ -4527,5 +4527,30 @@
     "published_at": "2026-12-02T13:12:24.275948+00:00",
     "duration_seconds": 53.23,
     "perf": {}
+  },
+  {
+    "date": "2026-12-03",
+    "bucket": "gis_planning",
+    "feature_fingerprint": "gis_planning:ai site-suitability analysis",
+    "title": "AI Site-Suitability Analysis in GIS",
+    "title_variants": [
+      "Cut Site Selection Time by 70% with GIS AI",
+      "How to Automate Multi-Variable Site Suitability"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Ever spend weeks manually cross-referencing zoning laws, topography, and utility access for a new parcel?",
+      "Modern GIS platforms now feature AI-driven site-suitability analysis that instantly processes these constraints.",
+      "By ingesting vector layers, LiDAR point clouds, and municipal databases, machine learning algorithms weight variables like slope stability, setbacks, and utility proximity in real time.",
+      "Instead of running multi-day overlay operations, engineers can generate heatmaps identifying high-feasibility zones in minutes.",
+      "In a recent multi-acre commercial development, this automated workflow reduced preliminary site evaluation timelines by seventy percent.",
+      "Stop manual constraint mapping and test your next project's parameters instantly in GIS. Drop your current site selection bottleneck in the comments below."
+    ],
+    "narration": "Ever spend weeks manually cross-referencing zoning laws, topography, and utility access for a new parcel? Ever spend weeks manually cross-referencing zoning laws, topography, and utility access for a new parcel? Modern GIS platforms now feature AI-driven site-suitability analysis that instantly processes these constraints. By ingesting vector layers, LiDAR point clouds, and municipal databases, machine learning algorithms weight variables like slope stability, setbacks, and utility proximity in real time. Instead of running multi-day overlay operations, engineers can generate heatmaps identifying high-feasibility zones in minutes. In a recent multi-acre commercial development, this automated workflow reduced preliminary site evaluation timelines by seventy percent. Stop manual constraint mapping and test your next project's parameters instantly in GIS. Drop your current site selection bottleneck in the comments below.",
+    "video_id": "KQ3Feorl_MY",
+    "url": "https://youtu.be/KQ3Feorl_MY",
+    "published_at": "2026-12-03T02:54:32.627969+00:00",
+    "duration_seconds": 55.66,
+    "perf": {}
   }
 ]
