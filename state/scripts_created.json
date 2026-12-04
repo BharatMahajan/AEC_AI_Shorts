@@ -4602,5 +4602,30 @@
     "published_at": "2026-12-04T04:42:25.407821+00:00",
     "duration_seconds": 56.04,
     "perf": {}
+  },
+  {
+    "date": "2026-12-04",
+    "bucket": "coordination_clash",
+    "feature_fingerprint": "coordination_clash:issue auto-routing",
+    "title": "Stop Manually Assigning Clashes in Navisworks",
+    "title_variants": [
+      "How AI Issue Auto-Routing Fixes Coordination Chaos",
+      "Stop Wasting Hours Routing Coordination Clashes"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your coordination software stopped waiting for you to manually route every single clash?",
+      "In large MEP and structural federated models, sorting thousands of clashes in Navisworks wastes dozens of billable hours per coordination cycle.",
+      "Issue auto-routing uses machine learning trained on historical project data to analyze clash geometry and metadata instantly.",
+      "It detects if a clash belongs to the mechanical subcontractor or the structural engineer and automatically populates the issue tracker with the correct assignee, priority, and viewpoint.",
+      "Teams using auto-routing cut their issue assignment time by up to sixty-five percent, accelerating resolution cycles before site mobilization.",
+      "Stop sorting spreadsheets and let your BIM workflows run smarter. Drop a comment below with your biggest coordination bottleneck."
+    ],
+    "narration": "What if your coordination software stopped waiting for you to manually route every single clash? What if your coordination software stopped waiting for you to manually route every single clash? In large MEP and structural federated models, sorting thousands of clashes in Navisworks wastes dozens of billable hours per coordination cycle. Issue auto-routing uses machine learning trained on historical project data to analyze clash geometry and metadata instantly. It detects if a clash belongs to the mechanical subcontractor or the structural engineer and automatically populates the issue tracker with the correct assignee, priority, and viewpoint. Teams using auto-routing cut their issue assignment time by up to sixty-five percent, accelerating resolution cycles before site mobilization. Stop sorting spreadsheets and let your BIM workflows run smarter. Drop a comment below with your biggest coordination bottleneck.",
+    "video_id": "UwCjb76wehk",
+    "url": "https://youtu.be/UwCjb76wehk",
+    "published_at": "2026-12-04T22:41:08.299930+00:00",
+    "duration_seconds": 52.3,
+    "perf": {}
   }
 ]
