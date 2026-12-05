@@ -4627,5 +4627,31 @@
     "published_at": "2026-12-04T22:41:08.299930+00:00",
     "duration_seconds": 52.3,
     "perf": {}
+  },
+  {
+    "date": "2026-12-05",
+    "bucket": "gis_planning",
+    "feature_fingerprint": "gis_planning:automated zoning compliance",
+    "title": "Automate Zoning Compliance in GIS",
+    "title_variants": [
+      "Stop Manual Zoning Reviews in GIS",
+      "Automate Zoning Compliance Checks"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Still spending weeks manually cross-referencing municipal code books against parcel boundaries in GIS?",
+      "Manual zoning reviews stall early-stage feasibility and trigger costly redesigns when setbacks or floor-area-ratios are missed.",
+      "Modern GIS platforms now feature automated zoning compliance engines that ingest local municipal land-use ordinances directly into spatial databases.",
+      "The tool parses vectorized zoning codes and runs spatial intersection queries against 3D parcel masses in seconds.",
+      "You get an instant, auditable compliance matrix detailing height limits, lot coverage, and parking minimums.",
+      "Teams are cutting zoning due diligence time by seventy percent and catching non-compliance before schematic design.",
+      "Test this in your GIS workspace today, and drop a comment on how you handle complex overlay districts."
+    ],
+    "narration": "Still spending weeks manually cross-referencing municipal code books against parcel boundaries in GIS? Still spending weeks manually cross-referencing municipal code books against parcel boundaries in GIS? Manual zoning reviews stall early-stage feasibility and trigger costly redesigns when setbacks or floor-area-ratios are missed. Modern GIS platforms now feature automated zoning compliance engines that ingest local municipal land-use ordinances directly into spatial databases. The tool parses vectorized zoning codes and runs spatial intersection queries against 3D parcel masses in seconds. You get an instant, auditable compliance matrix detailing height limits, lot coverage, and parking minimums. Teams are cutting zoning due diligence time by seventy percent and catching non-compliance before schematic design. Test this in your GIS workspace today, and drop a comment on how you handle complex overlay districts.",
+    "video_id": "fQSBaNLLjj0",
+    "url": "https://youtu.be/fQSBaNLLjj0",
+    "published_at": "2026-12-05T12:26:42.877508+00:00",
+    "duration_seconds": 55.06,
+    "perf": {}
   }
 ]
