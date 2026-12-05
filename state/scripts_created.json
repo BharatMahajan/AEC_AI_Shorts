@@ -4653,5 +4653,31 @@
     "published_at": "2026-12-05T12:26:42.877508+00:00",
     "duration_seconds": 55.06,
     "perf": {}
+  },
+  {
+    "date": "2026-12-05",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:ai load calculations",
+    "title": "Stop Manual HVAC Peak Load Calcs",
+    "title_variants": [
+      "Automate MEP Peak Loads in Minutes",
+      "ASHRAE Load Calcs with AI Routing"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Tired of spending days manually updating ASHRAE peak loads every time an architectural partition shifts?",
+      "For MEP engineers, recalculating thermal zones and CFM requirements after every architectural revision kills project velocity.",
+      "Instead of tedious manual entry, you can deploy AI load calculations integrated directly into MEP routing software.",
+      "The algorithm parses spatial geometry, automatically applies local climate data, and recalculates peak heating and cooling loads instantly as duct and pipe paths update.",
+      "Teams using this workflow report a forty percent reduction in zone sizing time and zero thermal comfort compliance misses.",
+      "Stop wasting billable hours on spreadsheet updates.",
+      "Test AI-driven load calculations on your next Revit HVAC model today."
+    ],
+    "narration": "Tired of spending days manually updating ASHRAE peak loads every time an architectural partition shifts? Tired of spending days manually updating ASHRAE peak loads every time an architectural partition shifts? For MEP engineers, recalculating thermal zones and CFM requirements after every architectural revision kills project velocity. Instead of tedious manual entry, you can deploy AI load calculations integrated directly into MEP routing software. The algorithm parses spatial geometry, automatically applies local climate data, and recalculates peak heating and cooling loads instantly as duct and pipe paths update. Teams using this workflow report a forty percent reduction in zone sizing time and zero thermal comfort compliance misses. Stop wasting billable hours on spreadsheet updates. Test AI-driven load calculations on your next Revit HVAC model today.",
+    "video_id": "uQh5maOKk6U",
+    "url": "https://youtu.be/uQh5maOKk6U",
+    "published_at": "2026-12-05T22:26:32.164522+00:00",
+    "duration_seconds": 54.26,
+    "perf": {}
   }
 ]
