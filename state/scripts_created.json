@@ -4703,5 +4703,31 @@
     "published_at": "2026-12-06T12:23:05.881527+00:00",
     "duration_seconds": 42.19,
     "perf": {}
+  },
+  {
+    "date": "2026-12-06",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:predictive cost overrun detection",
+    "title": "Predictive Cost Overruns in Primavera P6",
+    "title_variants": [
+      "Stop Overruns Before They Happen in Primavera P6",
+      "How AI Predicts Cost Overruns in P6"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Most project controls teams rely on lagging indicators to catch budget overruns, but by then, your contingency is already gone.",
+      "Oracle Primavera P6 now integrates predictive cost overrun detection using machine learning trained on historical earned value and daily field productivity logs.",
+      "Instead of waiting for month-end variance reports, the engine analyzes your current burn rate and resource allocation velocity against thousands of completed projects.",
+      "When productivity dips on critical path activities, the algorithm flags a potential budget breach with a confidence interval.",
+      "In recent pilot projects, this predictive feature reduced unplanned cost overruns by twelve percent by forcing mitigation before procurement lock-in.",
+      "Stop reacting to budget overruns and start forecasting them.",
+      "Drop a comment with your current project controls tool to see how predictive analytics integrates with your workflow."
+    ],
+    "narration": "What if your schedule software could flag a 15 percent cost overrun three months before it hits your bottom line? Most project controls teams rely on lagging indicators to catch budget overruns, but by then, your contingency is already gone. Oracle Primavera P6 now integrates predictive cost overrun detection using machine learning trained on historical earned value and daily field productivity logs. Instead of waiting for month-end variance reports, the engine analyzes your current burn rate and resource allocation velocity against thousands of completed projects. When productivity dips on critical path activities, the algorithm flags a potential budget breach with a confidence interval. In recent pilot projects, this predictive feature reduced unplanned cost overruns by twelve percent by forcing mitigation before procurement lock-in. Stop reacting to budget overruns and start forecasting them. Drop a comment with your current project controls tool to see how predictive analytics integrates with your workflow.",
+    "video_id": "yfxsJcycQSE",
+    "url": "https://youtu.be/yfxsJcycQSE",
+    "published_at": "2026-12-06T22:26:38.584968+00:00",
+    "duration_seconds": 57.98,
+    "perf": {}
   }
 ]
