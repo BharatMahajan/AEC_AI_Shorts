@@ -4729,5 +4729,30 @@
     "published_at": "2026-12-06T22:26:38.584968+00:00",
     "duration_seconds": 57.98,
     "perf": {}
+  },
+  {
+    "date": "2026-12-07",
+    "bucket": "civil_infra",
+    "feature_fingerprint": "civil_infra:earthwork volume optimization",
+    "title": "Stop Wasting BCF Volumes on Bad Grading",
+    "title_variants": [
+      "Civil 3D Earthwork Optimization Explained",
+      "How to Balance Cut and Fill with AI"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Stop wasting hours in Civil 3D tweaking surface profiles by hand.",
+      "The Grading Optimization extension uses machine learning to solve complex grading criteria automatically.",
+      "It runs hundreds of iterations against your constraints, including slope limits, retaining wall maximums, and zero-net-export targets.",
+      "In recent highway corridor tests, this automated balancing cut earthwork movement costs by fourteen percent while maintaining strict drainage gradients.",
+      "Stop guessing your mass haul diagrams.",
+      "Drop your grading constraints in the comments and let us know what vertical curves you are tackling next."
+    ],
+    "narration": "Are you still manually adjusting corridor subassemblies to balance your cut and fill? Stop wasting hours in Civil 3D tweaking surface profiles by hand. The Grading Optimization extension uses machine learning to solve complex grading criteria automatically. It runs hundreds of iterations against your constraints, including slope limits, retaining wall maximums, and zero-net-export targets. In recent highway corridor tests, this automated balancing cut earthwork movement costs by fourteen percent while maintaining strict drainage gradients. Stop guessing your mass haul diagrams. Drop your grading constraints in the comments and let us know what vertical curves you are tackling next.",
+    "video_id": "-MgLaN8Y5w4",
+    "url": "https://youtu.be/-MgLaN8Y5w4",
+    "published_at": "2026-12-07T14:00:00.798232+00:00",
+    "duration_seconds": 40.22,
+    "perf": {}
   }
 ]
