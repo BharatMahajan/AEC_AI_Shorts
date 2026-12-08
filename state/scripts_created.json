@@ -4781,5 +4781,29 @@
     "published_at": "2026-12-08T04:32:42.783791+00:00",
     "duration_seconds": 50.02,
     "perf": {}
+  },
+  {
+    "date": "2026-12-08",
+    "bucket": "civil_infra",
+    "feature_fingerprint": "civil_infra:automated corridor modeling",
+    "title": "Stop Manual Corridor Assembly in Civil 3D",
+    "title_variants": [
+      "Automated Corridor Modeling in Civil 3D",
+      "How to Cut Corridor Design Time by Half"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual corridor assembly modeling is costing your civil team dozens of billable hours on every highway alignment!",
+      "In Autodesk Civil 3D, machine learning-driven automated corridor modeling now predicts and generates assembly transitions, target mappings, and subassembly parameters based on your geotechnical and GIS inputs.",
+      "Instead of hand-coding complex transition regions and chasing assembly frequency errors node by node, the AI engine auto-applies parametric rules along the horizontal and vertical alignment.",
+      "Early adopters on mid-sized highway expansions are seeing a forty percent reduction in layout time and zero assembly breakages during plan production.",
+      "Stop wasting senior engineer time on routine subassembly mapping. Test automated corridors on your next alignment and drop your thoughts in the comments below."
+    ],
+    "narration": "Manual corridor assembly modeling is costing your civil team dozens of billable hours on every highway alignment! Manual corridor assembly modeling is costing your civil team dozens of billable hours on every highway alignment! In Autodesk Civil 3D, machine learning-driven automated corridor modeling now predicts and generates assembly transitions, target mappings, and subassembly parameters based on your geotechnical and GIS inputs. Instead of hand-coding complex transition regions and chasing assembly frequency errors node by node, the AI engine auto-applies parametric rules along the horizontal and vertical alignment. Early adopters on mid-sized highway expansions are seeing a forty percent reduction in layout time and zero assembly breakages during plan production. Stop wasting senior engineer time on routine subassembly mapping. Test automated corridors on your next alignment and drop your thoughts in the comments below.",
+    "video_id": "444SF8CRrEw",
+    "url": "https://youtu.be/444SF8CRrEw",
+    "published_at": "2026-12-08T15:20:27.731136+00:00",
+    "duration_seconds": 53.69,
+    "perf": {}
   }
 ]
