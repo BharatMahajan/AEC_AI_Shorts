@@ -4754,5 +4754,32 @@
     "published_at": "2026-12-07T14:00:00.798232+00:00",
     "duration_seconds": 40.22,
     "perf": {}
+  },
+  {
+    "date": "2026-12-08",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:ai command suggestions",
+    "title": "Stop Hunting for CAD Commands in AutoCAD",
+    "title_variants": [
+      "Stop Hunting for CAD Commands in AutoCAD",
+      "AutoCAD Command Suggestions Save You Hours",
+      "How AI Command Suggestions Speed Up Drafting"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Are you still wasting keystrokes digging through nested menus for obscure drafting commands?",
+      "AutoCAD now features AI command suggestions that analyze your current drawing context and predict your next move.",
+      "Instead of typing full aliases or hunting through tool palettes, the predictive engine surfaces the exact command you need directly at your cursor.",
+      "Internal testing by Autodesk shows this reduces command search time by up to forty percent on dense utility plans.",
+      "For regional team leads managing high-pressure submittals, that translates to hours saved across a multi-person production team every single week.",
+      "Stop letting UI friction slow down your drafting workflow.",
+      "Drop a comment below with your most-used AutoCAD shortcut, and subscribe for more practical AEC tech tips."
+    ],
+    "narration": "Are you still wasting keystrokes digging through nested menus for obscure drafting commands? Are you still wasting keystrokes digging through nested menus for obscure drafting commands? AutoCAD now features AI command suggestions that analyze your current drawing context and predict your next move. Instead of typing full aliases or hunting through tool palettes, the predictive engine surfaces the exact command you need directly at your cursor. Internal testing by Autodesk shows this reduces command search time by up to forty percent on dense utility plans. For regional team leads managing high-pressure submittals, that translates to hours saved across a multi-person production team every single week. Stop letting UI friction slow down your drafting workflow. Drop a comment below with your most-used AutoCAD shortcut, and subscribe for more practical AEC tech tips.",
+    "video_id": "_IMywtf1Q0A",
+    "url": "https://youtu.be/_IMywtf1Q0A",
+    "published_at": "2026-12-08T04:32:42.783791+00:00",
+    "duration_seconds": 50.02,
+    "perf": {}
   }
 ]
