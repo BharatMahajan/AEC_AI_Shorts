@@ -4829,5 +4829,30 @@
     "published_at": "2026-12-09T01:23:11.922947+00:00",
     "duration_seconds": 42.67,
     "perf": {}
+  },
+  {
+    "date": "2026-12-09",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:autonomous layout robots",
+    "title": "Autonomous Layout Robots End Manual Rework",
+    "title_variants": [
+      "Stop String-Lining: Autonomous Layout Robots Explained",
+      "Precision Site Layout via Computer Vision"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual string-lining on site is costing your concrete crews ten percent of their layout time to rework errors!",
+      "Regional engineering teams are dropping that error rate to near zero by deploying autonomous layout robots driven by computer vision.",
+      "These ground-based rovers ingest your IFC or DWG files directly, using LIDAR and optical tracking to project column lines, wall partitions, and MEP penetration points straight onto the subgrade.",
+      "Instead of two surveyors spending three days pulling tape grids, an autonomous unit paints up to four thousand points per day with millimeter accuracy.",
+      "It validates coordinates in real time against the BIM, eliminating compounding dimensional drift before the first pour.",
+      "Drop a comment with your current layout tolerance, and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "Manual string-lining on site is costing your concrete crews ten percent of their layout time to rework errors! Manual string-lining on site is costing your concrete crews ten percent of their layout time to rework errors! Regional engineering teams are dropping that error rate to near zero by deploying autonomous layout robots driven by computer vision. These ground-based rovers ingest your IFC or DWG files directly, using LIDAR and optical tracking to project column lines, wall partitions, and MEP penetration points straight onto the subgrade. Instead of two surveyors spending three days pulling tape grids, an autonomous unit paints up to four thousand points per day with millimeter accuracy. It validates coordinates in real time against the BIM, eliminating compounding dimensional drift before the first pour. Drop a comment with your current layout tolerance, and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "pfScDEBbTzs",
+    "url": "https://youtu.be/pfScDEBbTzs",
+    "published_at": "2026-12-09T17:12:23.813128+00:00",
+    "duration_seconds": 53.62,
+    "perf": {}
   }
 ]
