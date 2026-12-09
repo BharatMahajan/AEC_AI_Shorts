@@ -4805,5 +4805,29 @@
     "published_at": "2026-12-08T15:20:27.731136+00:00",
     "duration_seconds": 53.69,
     "perf": {}
+  },
+  {
+    "date": "2026-12-09",
+    "bucket": "transport",
+    "feature_fingerprint": "transport:ml traffic flow prediction",
+    "title": "ML Traffic Flow Prediction for Corridors",
+    "title_variants": [
+      "Stop Simulating Traffic the Old Way",
+      "How ML Predicts Corridor Congestion"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Traditional traffic modeling relies on static O-D matrices that fail during unexpected corridor disruptions.",
+      "Using machine learning traffic flow prediction tools, engineers can ingest live sensor feeds to dynamically update network demand in real time.",
+      "Instead of manual calibration loops taking weeks, ML algorithms train on historical bottleneck patterns to forecast queue lengths with high fidelity.",
+      "For your next arterial redesign, this cuts modeling iteration cycles by forty percent and improves LOS accuracy.",
+      "Drop your current transport modeling software in the comments, and subscribe for more technical AEC workflows."
+    ],
+    "narration": "What if your micro-simulation models could self-calibrate using real-time loop detector and trajectory data? Traditional traffic modeling relies on static O-D matrices that fail during unexpected corridor disruptions. Using machine learning traffic flow prediction tools, engineers can ingest live sensor feeds to dynamically update network demand in real time. Instead of manual calibration loops taking weeks, ML algorithms train on historical bottleneck patterns to forecast queue lengths with high fidelity. For your next arterial redesign, this cuts modeling iteration cycles by forty percent and improves LOS accuracy. Drop your current transport modeling software in the comments, and subscribe for more technical AEC workflows.",
+    "video_id": "1Acodw6Ho6k",
+    "url": "https://youtu.be/1Acodw6Ho6k",
+    "published_at": "2026-12-09T01:23:11.922947+00:00",
+    "duration_seconds": 42.67,
+    "perf": {}
   }
 ]
