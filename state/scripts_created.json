@@ -4854,5 +4854,31 @@
     "published_at": "2026-12-09T17:12:23.813128+00:00",
     "duration_seconds": 53.62,
     "perf": {}
+  },
+  {
+    "date": "2026-12-10",
+    "bucket": "docs_specs",
+    "feature_fingerprint": "docs_specs:spec compliance checking",
+    "title": "Automated Spec Compliance Checking with RFI",
+    "title_variants": [
+      "Stop Missed Submittals Using Automated Spec Checking",
+      "How RFI Tools Automate Specification Compliance Reviews"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Are you still manually cross-referencing submittals against divisional specs?",
+      "That manual review loop is where critical compliance gaps slip through to the field.",
+      "Using automated spec compliance checking inside RFI, project teams ingest thousands of pages of project manuals instantly.",
+      "The embedded natural language engine parses contractor submittals, matches performance metrics directly to ASTM or ACI standards, and flags discrepancies.",
+      "In recent pilot deployments, this drops submittal review cycle times by forty percent while catching missed requirements before steel gets fabricated.",
+      "Stop hunting through PDF page four-thousand.",
+      "Drop your current review bottleneck in the comments and subscribe for more technical AEC tech breakdowns."
+    ],
+    "narration": "Are you still manually cross-referencing submittals against divisional specs? Are you still manually cross-referencing submittals against divisional specs? That manual review loop is where critical compliance gaps slip through to the field. Using automated spec compliance checking inside RFI, project teams ingest thousands of pages of project manuals instantly. The embedded natural language engine parses contractor submittals, matches performance metrics directly to ASTM or ACI standards, and flags discrepancies. In recent pilot deployments, this drops submittal review cycle times by forty percent while catching missed requirements before steel gets fabricated. Stop hunting through PDF page four-thousand. Drop your current review bottleneck in the comments and subscribe for more technical AEC tech breakdowns.",
+    "video_id": "mOVu_vOJdBA",
+    "url": "https://youtu.be/mOVu_vOJdBA",
+    "published_at": "2026-12-10T05:52:16.332008+00:00",
+    "duration_seconds": 47.81,
+    "perf": {}
   }
 ]
