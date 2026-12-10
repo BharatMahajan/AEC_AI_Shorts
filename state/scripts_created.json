@@ -4880,5 +4880,30 @@
     "published_at": "2026-12-10T05:52:16.332008+00:00",
     "duration_seconds": 47.81,
     "perf": {}
+  },
+  {
+    "date": "2026-12-10",
+    "bucket": "water_environmental",
+    "feature_fingerprint": "water_environmental:demand forecasting for water systems",
+    "title": "Stop Over-Designing Water Networks with Static Peaks",
+    "title_variants": [
+      "AI-Driven Water Demand Forecasting Beats Peak Factors",
+      "Calibrate Your Hydraulic Model with Real-Time ML Demand"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Static peak demand factors are quietly wasting millions in your municipal water infrastructure designs!",
+      "Practicing water resources engineers know traditional peaking methods lead to oversized pipes and inflated capex.",
+      "Instead, feed your hydraulic model with machine-learning demand forecasting trained on SCADA telemetry and smart meter intervals.",
+      "This engine ingests weather, zoning, and historical diurnal curves to predict nodal consumption at 15-minute intervals.",
+      "Integrating this with InfoWorks or EPANET cuts peak over-design by up to 22 percent while maintaining pressure head compliance.",
+      "Stop sizing mains for worst-case spreadsheets. Test your next network against ML-driven hydraulic models and drop your project costs."
+    ],
+    "narration": "Static peak demand factors are quietly wasting millions in your municipal water infrastructure designs! Static peak demand factors are quietly wasting millions in your municipal water infrastructure designs! Practicing water resources engineers know traditional peaking methods lead to oversized pipes and inflated capex. Instead, feed your hydraulic model with machine-learning demand forecasting trained on SCADA telemetry and smart meter intervals. This engine ingests weather, zoning, and historical diurnal curves to predict nodal consumption at 15-minute intervals. Integrating this with InfoWorks or EPANET cuts peak over-design by up to 22 percent while maintaining pressure head compliance. Stop sizing mains for worst-case spreadsheets. Test your next network against ML-driven hydraulic models and drop your project costs.",
+    "video_id": "1TES_O23lFc",
+    "url": "https://youtu.be/1TES_O23lFc",
+    "published_at": "2026-12-10T18:45:22.042658+00:00",
+    "duration_seconds": 49.75,
+    "perf": {}
   }
 ]
