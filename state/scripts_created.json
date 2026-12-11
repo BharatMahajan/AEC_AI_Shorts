@@ -4905,5 +4905,30 @@
     "published_at": "2026-12-10T18:45:22.042658+00:00",
     "duration_seconds": 49.75,
     "perf": {}
+  },
+  {
+    "date": "2026-12-11",
+    "bucket": "transport",
+    "feature_fingerprint": "transport:ai signal-timing optimization",
+    "title": "AI Signal Timing Optimization for AEC Engineers",
+    "title_variants": [
+      "Cut Intersection Delay by 22 Percent Using AI Traffic Modeling",
+      "How Traffic Modeling Algorithms Optimize Urban Signal Timings"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "If you are designing urban arterials, static signal timing plans create bottlenecks before construction even finishes.",
+      "Instead of manual micro-simulation calibration, traffic modeling tools now deploy reinforcement learning for AI signal-timing optimization.",
+      "These algorithms ingest loop detector data and connected vehicle feeds to dynamically adjust green splits and offset phasing across the entire intersection network.",
+      "In a recent downtown corridor deployment using Vissim coupled with an optimization script, average vehicle delay dropped by twenty-two percent and queue spillbacks fell by thirty-five percent.",
+      "Stop wasting hours tweaking saturation flows by hand in Synchro.",
+      "Drop your current traffic model into the comments, and subscribe for more technical civil workflow breakdowns."
+    ],
+    "narration": "What if your urban corridor models could self-optimize signal phases in real time? If you are designing urban arterials, static signal timing plans create bottlenecks before construction even finishes. Instead of manual micro-simulation calibration, traffic modeling tools now deploy reinforcement learning for AI signal-timing optimization. These algorithms ingest loop detector data and connected vehicle feeds to dynamically adjust green splits and offset phasing across the entire intersection network. In a recent downtown corridor deployment using Vissim coupled with an optimization script, average vehicle delay dropped by twenty-two percent and queue spillbacks fell by thirty-five percent. Stop wasting hours tweaking saturation flows by hand in Synchro. Drop your current traffic model into the comments, and subscribe for more technical civil workflow breakdowns.",
+    "video_id": "Ni73Vu0gEz8",
+    "url": "https://youtu.be/Ni73Vu0gEz8",
+    "published_at": "2026-12-11T07:44:23.522563+00:00",
+    "duration_seconds": 49.94,
+    "perf": {}
   }
 ]
