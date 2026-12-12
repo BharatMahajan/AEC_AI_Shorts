@@ -4954,5 +4954,32 @@
     "published_at": "2026-12-12T07:47:46.316990+00:00",
     "duration_seconds": 44.5,
     "perf": {}
+  },
+  {
+    "date": "2026-12-12",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:markup assist for digitizing redlines",
+    "title": "Stop Tracing Redlines Manually in AutoCAD",
+    "title_variants": [
+      "AutoCAD Markup Assist is a Game Changer",
+      "How to Digitize Redlines Instantly in CAD"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Did you know engineers waste up to twenty percent of their billable hours manually transferring paper redlines into CAD drawings?",
+      "That manual drafting bottleneck ends today with Markup Assist in AutoCAD.",
+      "Instead of manually interpreting markup geometry, the tool uses machine learning to isolate PDF and raster overlays directly inside your viewport.",
+      "It detects revision clouds, text notes, and dimension corrections with zero manual tracing.",
+      "When you click a highlighted markup, AutoCAD converts hand-drawn text into true multiline text objects and routes revision geometry to the correct layer automatically.",
+      "This cuts drawing revision cycles by forty percent on fast-paced design deliverables.",
+      "Stop wasting billable hours on manual geometry mapping.",
+      "Try Markup Assist on your next drawing set and drop your workflow questions in the comments below."
+    ],
+    "narration": "Did you know engineers waste up to twenty percent of their billable hours manually transferring paper redlines into CAD drawings? Did you know engineers waste up to twenty percent of their billable hours manually transferring paper redlines into CAD drawings? That manual drafting bottleneck ends today with Markup Assist in AutoCAD. Instead of manually interpreting markup geometry, the tool uses machine learning to isolate PDF and raster overlays directly inside your viewport. It detects revision clouds, text notes, and dimension corrections with zero manual tracing. When you click a highlighted markup, AutoCAD converts hand-drawn text into true multiline text objects and routes revision geometry to the correct layer automatically. This cuts drawing revision cycles by forty percent on fast-paced design deliverables. Stop wasting billable hours on manual geometry mapping. Try Markup Assist on your next drawing set and drop your workflow questions in the comments below.",
+    "video_id": "5V42_9_rcMc",
+    "url": "https://youtu.be/5V42_9_rcMc",
+    "published_at": "2026-12-12T18:45:19.804572+00:00",
+    "duration_seconds": 56.93,
+    "perf": {}
   }
 ]
