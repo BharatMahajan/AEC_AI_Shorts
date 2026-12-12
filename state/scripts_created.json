@@ -4930,5 +4930,29 @@
     "published_at": "2026-12-11T07:44:23.522563+00:00",
     "duration_seconds": 49.94,
     "perf": {}
+  },
+  {
+    "date": "2026-12-12",
+    "bucket": "reality_capture",
+    "feature_fingerprint": "reality_capture:progress tracking from site scans",
+    "title": "AI Progress Tracking from Point Cloud Scans",
+    "title_variants": [
+      "Automate Site Progress Tracking with AI Point Clouds",
+      "Stop Manual Schedule Verification in Construction"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Regional leads, stop wasting hours cross-referencing laser scans against your design models manually.",
+      "Using automated progress tracking via point cloud processing, AI engine algorithms ingest raw LiDAR data straight from the field.",
+      "The software segments structural elements, compares installed concrete and steel against the BIM, and flags deviations instantly.",
+      "One project team cut weekly schedule reconciliation from twelve hours down to twenty minutes while achieving ninety-eight percent volume verification accuracy.",
+      "Stop lagging behind your physical site work. Drop your reality capture workflows in the comments and subscribe for more AEC tech breakdowns."
+    ],
+    "narration": "What if your weekly site scans updated your Primavera schedule automatically without a single manual takeoff? Regional leads, stop wasting hours cross-referencing laser scans against your design models manually. Using automated progress tracking via point cloud processing, AI engine algorithms ingest raw LiDAR data straight from the field. The software segments structural elements, compares installed concrete and steel against the BIM, and flags deviations instantly. One project team cut weekly schedule reconciliation from twelve hours down to twenty minutes while achieving ninety-eight percent volume verification accuracy. Stop lagging behind your physical site work. Drop your reality capture workflows in the comments and subscribe for more AEC tech breakdowns.",
+    "video_id": "JsjSUiDrXGw",
+    "url": "https://youtu.be/JsjSUiDrXGw",
+    "published_at": "2026-12-12T07:47:46.316990+00:00",
+    "duration_seconds": 44.5,
+    "perf": {}
   }
 ]
