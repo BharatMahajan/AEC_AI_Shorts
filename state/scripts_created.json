@@ -4981,5 +4981,30 @@
     "published_at": "2026-12-12T18:45:19.804572+00:00",
     "duration_seconds": 56.93,
     "perf": {}
+  },
+  {
+    "date": "2026-12-13",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:cv-based ppe/safety monitoring",
+    "title": "Stop PPE Violations Before OSHA Arrives",
+    "title_variants": [
+      "Computer Vision Safety Monitoring in AEC",
+      "Real-Time PPE Detection on Jobsites"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your site cameras could flag missing hardhats and harnesses in real time before an incident occurs?",
+      "We are moving past reactive safety audits toward automated prevention using computer vision.",
+      "By feeding live feeds from tower and perimeter cameras into edge-processing models, the system instantly detects workers without high-vis vests, eye protection, or fall arrest systems.",
+      "When a breach occurs, it triggers an instant audio alert on site and logs the infraction in your safety dashboard with a timestamp and location crop.",
+      "Firms deploying this automated PPE compliance are cutting OSHA-recordable incident rates by up to forty percent while slashing manual safety inspection hours.",
+      "Drop a comment on how your team handles daily safety observation logs right now."
+    ],
+    "narration": "What if your site cameras could flag missing hardhats and harnesses in real time before an incident occurs? What if your site cameras could flag missing hardhats and harnesses in real time before an incident occurs? We are moving past reactive safety audits toward automated prevention using computer vision. By feeding live feeds from tower and perimeter cameras into edge-processing models, the system instantly detects workers without high-vis vests, eye protection, or fall arrest systems. When a breach occurs, it triggers an instant audio alert on site and logs the infraction in your safety dashboard with a timestamp and location crop. Firms deploying this automated PPE compliance are cutting OSHA-recordable incident rates by up to forty percent while slashing manual safety inspection hours. Drop a comment on how your team handles daily safety observation logs right now.",
+    "video_id": "cjt6z2KurZY",
+    "url": "https://youtu.be/cjt6z2KurZY",
+    "published_at": "2026-12-13T06:02:35.077290+00:00",
+    "duration_seconds": 48.6,
+    "perf": {}
   }
 ]
