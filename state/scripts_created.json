@@ -5006,5 +5006,30 @@
     "published_at": "2026-12-13T06:02:35.077290+00:00",
     "duration_seconds": 48.6,
     "perf": {}
+  },
+  {
+    "date": "2026-12-14",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:activity insights",
+    "title": "Stop Guessing Billable Hours: AutoCAD Activity Insights Explained",
+    "title_variants": [
+      "How AutoCAD Activity Insights Tracks Every Design Minute",
+      "Stop Manual Timesheets: AutoCAD Activity Insights"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Ever wonder how many hours your team actually spends inside a complex dwg file?",
+      "In AutoCAD, the Activity Insights feature automatically logs every design action, command execution, and total editing time in the background.",
+      "Instead of guessing billable hours or piecing together fragmented version history, you get an automated event log tracking file modifications down to the exact user and timestamp.",
+      "For engineering leads managing multi-discipline submittals, this visibility cuts project audit time by up to 40 percent.",
+      "Stop relying on manual timesheets for CAD billables.",
+      "Drop your current time-tracking workflow in the comments and subscribe for more AEC tech breakdowns."
+    ],
+    "narration": "Ever wonder how many hours your team actually spends inside a complex dwg file? Ever wonder how many hours your team actually spends inside a complex dwg file? In AutoCAD, the Activity Insights feature automatically logs every design action, command execution, and total editing time in the background. Instead of guessing billable hours or piecing together fragmented version history, you get an automated event log tracking file modifications down to the exact user and timestamp. For engineering leads managing multi-discipline submittals, this visibility cuts project audit time by up to 40 percent. Stop relying on manual timesheets for CAD billables. Drop your current time-tracking workflow in the comments and subscribe for more AEC tech breakdowns.",
+    "video_id": "Yc5I5vFQQsg",
+    "url": "https://youtu.be/Yc5I5vFQQsg",
+    "published_at": "2026-12-14T05:49:15.818132+00:00",
+    "duration_seconds": 45.72,
+    "perf": {}
   }
 ]
