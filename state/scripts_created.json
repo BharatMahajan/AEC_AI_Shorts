@@ -5031,5 +5031,30 @@
     "published_at": "2026-12-14T05:49:15.818132+00:00",
     "duration_seconds": 45.72,
     "perf": {}
+  },
+  {
+    "date": "2026-12-14",
+    "bucket": "bim_authoring",
+    "feature_fingerprint": "bim_authoring:early-stage massing with forma",
+    "title": "Generative Massing in Revit with Forma",
+    "title_variants": [
+      "Stop Guessing Site Massing in Revit",
+      "Generative Massing Workflow with Forma"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Most design leads burn days manually iterating early-stage site massing inside Revit before running basic environmental checks.",
+      "Instead, push your site context directly into Autodesk Forma for real-time generative massing.",
+      "Forma instantly simulates microclimate wind patterns, sunlight hours, and operational energy potential across hundreds of design options simultaneously.",
+      "Once you select the optimal massing iteration, push those geometry parameters seamlessly back into Revit via the Forma extension to start your detailed BIM authoring.",
+      "Teams using this workflow cut initial conceptual exploration time by over forty percent while baking performance data into day one.",
+      "Test your next site in Forma today and drop your workflow questions in the comments below."
+    ],
+    "narration": "What if your initial conceptual massing in Revit could instantly compute wind, sun, and noise analytics before you even lock down a footprint? Most design leads burn days manually iterating early-stage site massing inside Revit before running basic environmental checks. Instead, push your site context directly into Autodesk Forma for real-time generative massing. Forma instantly simulates microclimate wind patterns, sunlight hours, and operational energy potential across hundreds of design options simultaneously. Once you select the optimal massing iteration, push those geometry parameters seamlessly back into Revit via the Forma extension to start your detailed BIM authoring. Teams using this workflow cut initial conceptual exploration time by over forty percent while baking performance data into day one. Test your next site in Forma today and drop your workflow questions in the comments below.",
+    "video_id": "uiGRJLXWUhE",
+    "url": "https://youtu.be/uiGRJLXWUhE",
+    "published_at": "2026-12-14T19:53:30.998685+00:00",
+    "duration_seconds": 52.03,
+    "perf": {}
   }
 ]
