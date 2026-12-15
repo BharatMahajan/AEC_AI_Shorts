@@ -5056,5 +5056,30 @@
     "published_at": "2026-12-14T19:53:30.998685+00:00",
     "duration_seconds": 52.03,
     "perf": {}
+  },
+  {
+    "date": "2026-12-15",
+    "bucket": "structural",
+    "feature_fingerprint": "structural:ai member sizing optimization",
+    "title": "AI Member Sizing Optimization in Structural Analysis",
+    "title_variants": [
+      "Stop Over-Designing Steel Beams With AI",
+      "How AI Cuts Structural Steel Weight by 15 Percent"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Traditional steel framing design leaves tons of excess capacity on the table!",
+      "Practicing structural engineers know standard iterative sizing in finite element software eats up billable hours fast.",
+      "Instead of manual trial-and-error, advanced structural analysis tools now feature AI member sizing optimization.",
+      "The algorithm runs thousands of genetic iterations against your ultimate limit state and serviceability deflection criteria simultaneously.",
+      "By evaluating real-time load paths across your entire 3D FEM model, it slashes total steel tonnage by up to 15 percent without violating AISC code checks.",
+      "Drop your current section optimization workflow in the comments and subscribe for more structural automation tips."
+    ],
+    "narration": "Traditional steel framing design leaves tons of excess capacity on the table! Traditional steel framing design leaves tons of excess capacity on the table! Practicing structural engineers know standard iterative sizing in finite element software eats up billable hours fast. Instead of manual trial-and-error, advanced structural analysis tools now feature AI member sizing optimization. The algorithm runs thousands of genetic iterations against your ultimate limit state and serviceability deflection criteria simultaneously. By evaluating real-time load paths across your entire 3D FEM model, it slashes total steel tonnage by up to 15 percent without violating AISC code checks. Drop your current section optimization workflow in the comments and subscribe for more structural automation tips.",
+    "video_id": "XA6KgCtmOEg",
+    "url": "https://youtu.be/XA6KgCtmOEg",
+    "published_at": "2026-12-15T12:08:04.980394+00:00",
+    "duration_seconds": 46.97,
+    "perf": {}
   }
 ]
