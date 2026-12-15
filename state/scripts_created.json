@@ -5081,5 +5081,32 @@
     "published_at": "2026-12-15T12:08:04.980394+00:00",
     "duration_seconds": 46.97,
     "perf": {}
+  },
+  {
+    "date": "2026-12-15",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:ml energy-use prediction",
+    "title": "Stop Guessing MEP Energy Loads",
+    "title_variants": [
+      "Predict Energy Use in MEP Routing",
+      "ML-Driven Energy Prediction for MEP"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Still relying on static ASHRAE thumb rules for early-stage thermal loads?",
+      "You are over-sizing ductwork and buying redundant chillers because traditional calculations miss dynamic building physics.",
+      "Instead, use MEP routing software embedded with machine learning energy-use prediction.",
+      "The algorithm analyzes spatial geometry, local weather data, and thermal mass simultaneously during the initial layout phase.",
+      "It forecasts hourly energy consumption and peak loads while you route your HVAC and hydronic systems.",
+      "Engineering firms using this integrated simulation report up to twenty-two percent reduction in peak cooling capacity requirements.",
+      "Stop over-engineering your plant rooms.",
+      "Test your next schematic layout with integrated energy prediction and drop your thermal baseline today."
+    ],
+    "narration": "Still relying on static ASHRAE thumb rules for early-stage thermal loads? Still relying on static ASHRAE thumb rules for early-stage thermal loads? You are over-sizing ductwork and buying redundant chillers because traditional calculations miss dynamic building physics. Instead, use MEP routing software embedded with machine learning energy-use prediction. The algorithm analyzes spatial geometry, local weather data, and thermal mass simultaneously during the initial layout phase. It forecasts hourly energy consumption and peak loads while you route your HVAC and hydronic systems. Engineering firms using this integrated simulation report up to twenty-two percent reduction in peak cooling capacity requirements. Stop over-engineering your plant rooms. Test your next schematic layout with integrated energy prediction and drop your thermal baseline today.",
+    "video_id": "e594p2NIEjc",
+    "url": "https://youtu.be/e594p2NIEjc",
+    "published_at": "2026-12-15T23:39:11.816864+00:00",
+    "duration_seconds": 51.67,
+    "perf": {}
   }
 ]
