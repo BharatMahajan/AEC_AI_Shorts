@@ -5134,5 +5134,31 @@
     "published_at": "2026-12-16T07:26:43.106231+00:00",
     "duration_seconds": 55.32,
     "perf": {}
+  },
+  {
+    "date": "2026-12-16",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:clash-aware mep layout",
+    "title": "Stop Rerouting MEP Services Manually",
+    "title_variants": [
+      "How MEP Routing AI Eliminates Coordination Clashes",
+      "Automate Clash-Aware MEP Layouts Instantly"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Up to thirty percent of field installation hours are wasted resolving MEP clashes that could have been avoided during design!",
+      "Manual pipe and duct routing through congested ceiling plenums forces endless back-and-forth between mechanical and structural teams.",
+      "Instead, use the clash-aware MEP layout feature inside MEP routing.",
+      "This engine ingests structural constraints, clearance codes, and duct sizing parameters to generate optimal multi-trade paths instantly.",
+      "It evaluates spatial clearance in real-time, preventing zero-clearance violations before drawings hit the floor.",
+      "Engineers using automated clash-aware layout cut coordination cycle times by over forty percent.",
+      "Stop fixing clashes reactively and start routing computationally. Drop your current coordination bottlenecks in the comments."
+    ],
+    "narration": "Up to thirty percent of field installation hours are wasted resolving MEP clashes that could have been avoided during design! Up to thirty percent of field installation hours are wasted resolving MEP clashes that could have been avoided during design! Manual pipe and duct routing through congested ceiling plenums forces endless back-and-forth between mechanical and structural teams. Instead, use the clash-aware MEP layout feature inside MEP routing. This engine ingests structural constraints, clearance codes, and duct sizing parameters to generate optimal multi-trade paths instantly. It evaluates spatial clearance in real-time, preventing zero-clearance violations before drawings hit the floor. Engineers using automated clash-aware layout cut coordination cycle times by over forty percent. Stop fixing clashes reactively and start routing computationally. Drop your current coordination bottlenecks in the comments.",
+    "video_id": "-soI9dgEDkM",
+    "url": "https://youtu.be/-soI9dgEDkM",
+    "published_at": "2026-12-16T22:43:50.928344+00:00",
+    "duration_seconds": 53.81,
+    "perf": {}
   }
 ]
