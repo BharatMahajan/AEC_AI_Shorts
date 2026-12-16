@@ -5108,5 +5108,31 @@
     "published_at": "2026-12-15T23:39:11.816864+00:00",
     "duration_seconds": 51.67,
     "perf": {}
+  },
+  {
+    "date": "2026-12-16",
+    "bucket": "structural",
+    "feature_fingerprint": "structural:automated rebar detailing",
+    "title": "Stop Manual Rebar Detailing",
+    "title_variants": [
+      "Automated Rebar Detailing in Structural Analysis",
+      "How AI Generates Fabrication-Ready Rebar Schedules"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual rebar detailing is wasting forty percent of your structural design hours!",
+      "Modern structural analysis software now features automated rebar detailing engines that instantly generate 3D reinforcement cages directly from finite element internal force results.",
+      "Instead of manually drawing every stirrup and lap splice in Revit, algorithms apply ACI or Eurocode seismic detailing rules to place longitudinal bars, shear links, and confinement zones autonomously.",
+      "This cuts drawing production time from days to minutes while eliminating standard schedule discrepancy errors.",
+      "Engineers can instantly run design iterations when load combinations change, keeping placement fully coordinated with clash-detection parameters.",
+      "Stop drafting bars manually and let code-driven algorithms handle your next foundation schedule.",
+      "Drop a comment below with your current detailing workflow."
+    ],
+    "narration": "Manual rebar detailing is wasting forty percent of your structural design hours! Manual rebar detailing is wasting forty percent of your structural design hours! Modern structural analysis software now features automated rebar detailing engines that instantly generate 3D reinforcement cages directly from finite element internal force results. Instead of manually drawing every stirrup and lap splice in Revit, algorithms apply ACI or Eurocode seismic detailing rules to place longitudinal bars, shear links, and confinement zones autonomously. This cuts drawing production time from days to minutes while eliminating standard schedule discrepancy errors. Engineers can instantly run design iterations when load combinations change, keeping placement fully coordinated with clash-detection parameters. Stop drafting bars manually and let code-driven algorithms handle your next foundation schedule. Drop a comment below with your current detailing workflow.",
+    "video_id": "6BC_d0_HOpk",
+    "url": "https://youtu.be/6BC_d0_HOpk",
+    "published_at": "2026-12-16T07:26:43.106231+00:00",
+    "duration_seconds": 55.32,
+    "perf": {}
   }
 ]
