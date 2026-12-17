@@ -5160,5 +5160,30 @@
     "published_at": "2026-12-16T22:43:50.928344+00:00",
     "duration_seconds": 53.81,
     "perf": {}
+  },
+  {
+    "date": "2026-12-17",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:ml schedule risk forecasting",
+    "title": "Stop Missing Critical Path Delays in Primavera P6",
+    "title_variants": [
+      "Predict Schedule Delays Before They Hit Your Critical Path",
+      "How ML Schedule Risk Forecasting Saves Primavera P6 Schedules"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Your baseline CPM schedule in Primavera P6 is already lying to you!",
+      "Traditional critical path method calculations miss cascading site delays because they rely on static durations.",
+      "Machine learning schedule risk forecasting ingests historical productivity logs, weather variability, and submittal lag to run thousands of Monte Carlo simulations automatically.",
+      "Instead of guessing float degradation, the engine flags exact activity paths with a high probability of breaching your milestone dates weeks in advance.",
+      "Teams using this predictive analytics layer cut schedule variance by twenty-two percent on complex civil projects.",
+      "Drop your current scheduling bottlenecks in the comments below, and subscribe for more technical AEC workflows."
+    ],
+    "narration": "Your baseline CPM schedule in Primavera P6 is already lying to you! Your baseline CPM schedule in Primavera P6 is already lying to you! Traditional critical path method calculations miss cascading site delays because they rely on static durations. Machine learning schedule risk forecasting ingests historical productivity logs, weather variability, and submittal lag to run thousands of Monte Carlo simulations automatically. Instead of guessing float degradation, the engine flags exact activity paths with a high probability of breaching your milestone dates weeks in advance. Teams using this predictive analytics layer cut schedule variance by twenty-two percent on complex civil projects. Drop your current scheduling bottlenecks in the comments below, and subscribe for more technical AEC workflows.",
+    "video_id": "NQ3x43x-I1E",
+    "url": "https://youtu.be/NQ3x43x-I1E",
+    "published_at": "2026-12-17T10:18:55.105643+00:00",
+    "duration_seconds": 48.07,
+    "perf": {}
   }
 ]
