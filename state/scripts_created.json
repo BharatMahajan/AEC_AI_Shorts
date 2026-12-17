@@ -5185,5 +5185,31 @@
     "published_at": "2026-12-17T10:18:55.105643+00:00",
     "duration_seconds": 48.07,
     "perf": {}
+  },
+  {
+    "date": "2026-12-17",
+    "bucket": "docs_specs",
+    "feature_fingerprint": "docs_specs:automated submittal review",
+    "title": "Automated Submittal Review with RFI AI",
+    "title_variants": [
+      "Cut Submittal Review Time by 60 Percent",
+      "How RFI AI Automates Submittal Cross-Checking"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your next submittal package reviewed itself against the project specs in seconds?",
+      "For regional engineering leads drowning in equipment data sheets and material compliance logs, manual cross-referencing is a massive bottleneck.",
+      "Using RFI, automated submittal review engines ingest PDF product data, parse manufacturer specifications, and execute a line-by-line validation against your baseline project requirements.",
+      "The model flags dimensional variances, rating mismatches, and missing ASTM certifications before it ever hits the engineer of record's desk.",
+      "Teams using this workflow report a sixty percent reduction in review cycle times and zero missed deviation flags.",
+      "Stop cross-checking submittals manually line by line.",
+      "Drop your current review bottleneck in the comments below."
+    ],
+    "narration": "What if your next submittal package reviewed itself against the project specs in seconds? What if your next submittal package reviewed itself against the project specs in seconds? For regional engineering leads drowning in equipment data sheets and material compliance logs, manual cross-referencing is a massive bottleneck. Using RFI, automated submittal review engines ingest PDF product data, parse manufacturer specifications, and execute a line-by-line validation against your baseline project requirements. The model flags dimensional variances, rating mismatches, and missing ASTM certifications before it ever hits the engineer of record's desk. Teams using this workflow report a sixty percent reduction in review cycle times and zero missed deviation flags. Stop cross-checking submittals manually line by line. Drop your current review bottleneck in the comments below.",
+    "video_id": "TTGd0j61TTI",
+    "url": "https://youtu.be/TTGd0j61TTI",
+    "published_at": "2026-12-17T19:52:29.105468+00:00",
+    "duration_seconds": 51.94,
+    "perf": {}
   }
 ]
