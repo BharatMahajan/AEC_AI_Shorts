@@ -5211,5 +5211,29 @@
     "published_at": "2026-12-17T19:52:29.105468+00:00",
     "duration_seconds": 51.94,
     "perf": {}
+  },
+  {
+    "date": "2026-12-18",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:automated duct/pipe routing",
+    "title": "Stop Manual MEP Routing",
+    "title_variants": [
+      "AI Automated Duct Routing in Revit",
+      "How MEP Routing AI Cuts Design Time"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Practicing mechanical engineers know that routing dense HVAC distribution through tight ceiling plenums eats up days of billable design time.",
+      "Using MEP routing tools with automated pathfinding, you can instantly generate collision-free runs that respect minimum slope, clearance zones, and ASHRAE fitting limits.",
+      "Instead of manually placing elbows and tweaking offsets segment by segment, the algorithm evaluates hundreds of spatial permutations against your Revit constraints in seconds.",
+      "Teams using automated duct and pipe routing report a forty percent reduction in spatial coordination hours on complex commercial floors.",
+      "Test automated routing on your next congested corridor and drop your routing time in half. Drop a comment with your biggest spatial bottleneck, and subscribe for more AEC tech breakdowns."
+    ],
+    "narration": "What if your next MEP coordination set routed every HVAC duct and pipe automatically without a single manual click? Practicing mechanical engineers know that routing dense HVAC distribution through tight ceiling plenums eats up days of billable design time. Using MEP routing tools with automated pathfinding, you can instantly generate collision-free runs that respect minimum slope, clearance zones, and ASHRAE fitting limits. Instead of manually placing elbows and tweaking offsets segment by segment, the algorithm evaluates hundreds of spatial permutations against your Revit constraints in seconds. Teams using automated duct and pipe routing report a forty percent reduction in spatial coordination hours on complex commercial floors. Test automated routing on your next congested corridor and drop your routing time in half. Drop a comment with your biggest spatial bottleneck, and subscribe for more AEC tech breakdowns.",
+    "video_id": "vpLUmXm8S3U",
+    "url": "https://youtu.be/vpLUmXm8S3U",
+    "published_at": "2026-12-18T09:57:53.403517+00:00",
+    "duration_seconds": 53.57,
+    "perf": {}
   }
 ]
