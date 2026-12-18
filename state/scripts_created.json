@@ -5235,5 +5235,31 @@
     "published_at": "2026-12-18T09:57:53.403517+00:00",
     "duration_seconds": 53.57,
     "perf": {}
+  },
+  {
+    "date": "2026-12-18",
+    "bucket": "water_environmental",
+    "feature_fingerprint": "water_environmental:ml treatment-plant process optimization",
+    "title": "ML Treatment-Plant Process Optimization for Water Engineers",
+    "title_variants": [
+      "Cut Chemical Costs in Water Treatment with ML",
+      "How ML Solves Water Treatment Plant Bottlenecks"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Are fluctuating influent water quality and strict effluent compliance limits blowing up your chemical dosing budgets?",
+      "Traditional PID loops react too slowly to sudden organic loading spikes in municipal wastewater streams.",
+      "Instead, you can feed real-time SCADA sensor data into a machine learning algorithm embedded directly within your hydraulic model.",
+      "This predictive control loop dynamically adjusts polymer and coagulant dosing rates before effluent violations occur.",
+      "Engineers using this automated workflow see up to eighteen percent lower coagulant usage and near-zero permit exceedances.",
+      "Stop reacting to lab grab samples too late.",
+      "Drop your current process optimization hurdles in the comments and subscribe for more advanced water engineering workflows."
+    ],
+    "narration": "Are fluctuating influent water quality and strict effluent compliance limits blowing up your chemical dosing budgets? Are fluctuating influent water quality and strict effluent compliance limits blowing up your chemical dosing budgets? Traditional PID loops react too slowly to sudden organic loading spikes in municipal wastewater streams. Instead, you can feed real-time SCADA sensor data into a machine learning algorithm embedded directly within your hydraulic model. This predictive control loop dynamically adjusts polymer and coagulant dosing rates before effluent violations occur. Engineers using this automated workflow see up to eighteen percent lower coagulant usage and near-zero permit exceedances. Stop reacting to lab grab samples too late. Drop your current process optimization hurdles in the comments and subscribe for more advanced water engineering workflows.",
+    "video_id": "S-EwziKTu7c",
+    "url": "https://youtu.be/S-EwziKTu7c",
+    "published_at": "2026-12-18T19:55:48.063364+00:00",
+    "duration_seconds": 49.66,
+    "perf": {}
   }
 ]
