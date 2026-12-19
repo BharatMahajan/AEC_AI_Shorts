@@ -5261,5 +5261,31 @@
     "published_at": "2026-12-18T19:55:48.063364+00:00",
     "duration_seconds": 49.66,
     "perf": {}
+  },
+  {
+    "date": "2026-12-19",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:earned-value anomaly detection",
+    "title": "Stop Chasing Schedule Variance in Primavera P6",
+    "title_variants": [
+      "Stop Chasing Schedule Variance in Primavera P6",
+      "Catch Earned Value Cost Spikes Before They Hit Your CPI"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "How many hours do you waste hunting down hidden cost spikes in your Primavera P6 schedule every month?",
+      "Manual earned-value analysis always catches variance too late, after your Cost Performance Index has already dipped below one.",
+      "Instead of spending days running blind value reports, use automated earned-value anomaly detection directly in Oracle Primavera Cloud.",
+      "The algorithm continuously scans your WBS cost loading against actual progress to flag abnormal CPI and Schedule Performance Index deviations at the activity level.",
+      "By isolating micro-variances before they cascade through critical path logic, project controls teams cut schedule audit times by forty percent.",
+      "Stop reacting to trailing indicators.",
+      "Drop your current scheduling pain points in the comments below."
+    ],
+    "narration": "How many hours do you waste hunting down hidden cost spikes in your Primavera P6 schedule every month? How many hours do you waste hunting down hidden cost spikes in your Primavera P6 schedule every month? Manual earned-value analysis always catches variance too late, after your Cost Performance Index has already dipped below one. Instead of spending days running blind value reports, use automated earned-value anomaly detection directly in Oracle Primavera Cloud. The algorithm continuously scans your WBS cost loading against actual progress to flag abnormal CPI and Schedule Performance Index deviations at the activity level. By isolating micro-variances before they cascade through critical path logic, project controls teams cut schedule audit times by forty percent. Stop reacting to trailing indicators. Drop your current scheduling pain points in the comments below.",
+    "video_id": "uX7LxFyR-bc",
+    "url": "https://youtu.be/uX7LxFyR-bc",
+    "published_at": "2026-12-19T09:32:33.141694+00:00",
+    "duration_seconds": 51.6,
+    "perf": {}
   }
 ]
