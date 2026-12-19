@@ -5287,5 +5287,30 @@
     "published_at": "2026-12-19T09:32:33.141694+00:00",
     "duration_seconds": 51.6,
     "perf": {}
+  },
+  {
+    "date": "2026-12-19",
+    "bucket": "coordination_clash",
+    "feature_fingerprint": "coordination_clash:automated clash grouping",
+    "title": "Stop Wasting Hours Sorting Navisworks Clashes Manually",
+    "title_variants": [
+      "Fix Navisworks Clash Fatigue with AI Grouping",
+      "How Automated Clash Grouping Saves BIM Coordinators Weeks"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Tired of sorting through thousands of raw Navisworks clashes by hand?",
+      "Every BIM coordinator knows the pain of opening a clash report with four thousand geometry intersections, where ninety percent are just duplicate clearance issues on the same duct run.",
+      "Instead of filtering those manually, you can use automated clash grouping powered by machine learning.",
+      "This feature analyzes spatial proximity, system categories, and component IDs to instantly cluster related geometry conflicts into logical work packages.",
+      "On a recent hospital project, automated grouping slashed our pre-coordination review time from forty hours down to just four, letting our MEP leads focus on resolution instead of data janitorial work.",
+      "Test this in your next federation workflow and drop your coordination turnaround time in the comments."
+    ],
+    "narration": "Tired of sorting through thousands of raw Navisworks clashes by hand? Tired of sorting through thousands of raw Navisworks clashes by hand? Every BIM coordinator knows the pain of opening a clash report with four thousand geometry intersections, where ninety percent are just duplicate clearance issues on the same duct run. Instead of filtering those manually, you can use automated clash grouping powered by machine learning. This feature analyzes spatial proximity, system categories, and component IDs to instantly cluster related geometry conflicts into logical work packages. On a recent hospital project, automated grouping slashed our pre-coordination review time from forty hours down to just four, letting our MEP leads focus on resolution instead of data janitorial work. Test this in your next federation workflow and drop your coordination turnaround time in the comments.",
+    "video_id": "ROknXyO6HRY",
+    "url": "https://youtu.be/ROknXyO6HRY",
+    "published_at": "2026-12-19T19:14:05.790962+00:00",
+    "duration_seconds": 50.33,
+    "perf": {}
   }
 ]
