@@ -5339,5 +5339,32 @@
     "published_at": "2026-12-20T09:40:41.211506+00:00",
     "duration_seconds": 53.86,
     "perf": {}
+  },
+  {
+    "date": "2026-12-20",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:drone progress capture",
+    "title": "Automated Drone Progress Capture in AEC",
+    "title_variants": [
+      "Cut Site Meeting Prep Time with Drone AI",
+      "How Computer Vision Tracks Jobsite Progress Instantly"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Still spending your entire Sunday manually stitching drone footage into weekly progress reports?",
+      "For regional project managers overseeing multiple sites, manual visual tracking drains engineering hours.",
+      "Instead, deploy autonomous drone flights paired with computer vision software to process site imagery instantly.",
+      "The algorithms compare 4D BIM schedules directly against orthomosaic site photos and point clouds.",
+      "This pipeline automatically flags lagging structural milestones and quantified deviation in cubic yards of poured concrete.",
+      "Teams using automated drone progress capture cut their weekly schedule variance reporting time by forty percent.",
+      "Stop wasting billable hours on manual photo logs.",
+      "Drop a comment below with the UAV platform your field team currently relies on."
+    ],
+    "narration": "Still spending your entire Sunday manually stitching drone footage into weekly progress reports? Still spending your entire Sunday manually stitching drone footage into weekly progress reports? For regional project managers overseeing multiple sites, manual visual tracking drains engineering hours. Instead, deploy autonomous drone flights paired with computer vision software to process site imagery instantly. The algorithms compare 4D BIM schedules directly against orthomosaic site photos and point clouds. This pipeline automatically flags lagging structural milestones and quantified deviation in cubic yards of poured concrete. Teams using automated drone progress capture cut their weekly schedule variance reporting time by forty percent. Stop wasting billable hours on manual photo logs. Drop a comment below with the UAV platform your field team currently relies on.",
+    "video_id": "iM87pO_HlN0",
+    "url": "https://youtu.be/iM87pO_HlN0",
+    "published_at": "2026-12-20T19:27:38.751250+00:00",
+    "duration_seconds": 52.44,
+    "perf": {}
   }
 ]
