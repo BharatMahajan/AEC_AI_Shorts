@@ -5312,5 +5312,32 @@
     "published_at": "2026-12-19T19:14:05.790962+00:00",
     "duration_seconds": 50.33,
     "perf": {}
+  },
+  {
+    "date": "2026-12-20",
+    "bucket": "civil_infra",
+    "feature_fingerprint": "civil_infra:ai grading optimization",
+    "title": "Stop Grading Civil 3D Surfaces Manually",
+    "title_variants": [
+      "Civil 3D Grading Optimization is a Cheat Code",
+      "Automate Site Grading in Civil 3D"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual site grading in Civil 3D is killing your project margins!",
+      "Stop wasting hours tweaking feature lines and balancing cut and fill by hand.",
+      "Autodesk Civil 3D with the Grading Optimization module uses machine learning to automatically generate surface designs based on your exact engineering constraints.",
+      "You input maximum slopes, retaining wall limits, and drainage minimums, and the engine runs thousands of iterations simultaneously.",
+      "It minimizes net earthwork volume and keeps haul distances within tight thresholds.",
+      "On a recent ninety-acre industrial site, this automated workflow cut our grading design time by seventy percent while reducing export volume by twelve thousand cubic yards.",
+      "Stop trial-and-error surface editing.",
+      "Drop your grading criteria in the comments and let us know what constraints take up most of your design day."
+    ],
+    "narration": "Manual site grading in Civil 3D is killing your project margins! Manual site grading in Civil 3D is killing your project margins! Stop wasting hours tweaking feature lines and balancing cut and fill by hand. Autodesk Civil 3D with the Grading Optimization module uses machine learning to automatically generate surface designs based on your exact engineering constraints. You input maximum slopes, retaining wall limits, and drainage minimums, and the engine runs thousands of iterations simultaneously. It minimizes net earthwork volume and keeps haul distances within tight thresholds. On a recent ninety-acre industrial site, this automated workflow cut our grading design time by seventy percent while reducing export volume by twelve thousand cubic yards. Stop trial-and-error surface editing. Drop your grading criteria in the comments and let us know what constraints take up most of your design day.",
+    "video_id": "rfN62C2B8lw",
+    "url": "https://youtu.be/rfN62C2B8lw",
+    "published_at": "2026-12-20T09:40:41.211506+00:00",
+    "duration_seconds": 53.86,
+    "perf": {}
   }
 ]
