@@ -5366,5 +5366,31 @@
     "published_at": "2026-12-20T19:27:38.751250+00:00",
     "duration_seconds": 52.44,
     "perf": {}
+  },
+  {
+    "date": "2026-12-21",
+    "bucket": "civil_infra",
+    "feature_fingerprint": "civil_infra:pressure-pipe network design",
+    "title": "Stop Routing Pressure Networks Manually in Civil 3D",
+    "title_variants": [
+      "Civil 3D Pressure Pipe AI Routing",
+      "Automate Pressure-Pipe Networks in Civil 3D"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual pressure-pipe routing in Civil 3D is wasting forty percent of your utility design schedule!",
+      "Stop manually clicking through profile views and fighting fitting libraries to meet minimum cover requirements.",
+      "Autodesk Civil 3D uses automated pressure-pipe network layout to instantly route water distribution and force mains.",
+      "The AI engine analyzes surface DEMs, existing utility crossings, and design constraints to auto-generate compliant pipe runs and fittings.",
+      "It instantly resolves vertical profile clearance clashes and sizes bends against manufacturer catalogs.",
+      "Senior engineers report a seventy-five percent drop in profile redline cycles on complex municipal layouts.",
+      "Stop burning hours on iterative fitting placements. Drop your thoughts in the comments and subscribe for more AEC tech workflows."
+    ],
+    "narration": "Manual pressure-pipe routing in Civil 3D is wasting forty percent of your utility design schedule! Manual pressure-pipe routing in Civil 3D is wasting forty percent of your utility design schedule! Stop manually clicking through profile views and fighting fitting libraries to meet minimum cover requirements. Autodesk Civil 3D uses automated pressure-pipe network layout to instantly route water distribution and force mains. The AI engine analyzes surface DEMs, existing utility crossings, and design constraints to auto-generate compliant pipe runs and fittings. It instantly resolves vertical profile clearance clashes and sizes bends against manufacturer catalogs. Senior engineers report a seventy-five percent drop in profile redline cycles on complex municipal layouts. Stop burning hours on iterative fitting placements. Drop your thoughts in the comments and subscribe for more AEC tech workflows.",
+    "video_id": "eV6NWODx6vc",
+    "url": "https://youtu.be/eV6NWODx6vc",
+    "published_at": "2026-12-21T11:01:50.814944+00:00",
+    "duration_seconds": 54.1,
+    "perf": {}
   }
 ]
