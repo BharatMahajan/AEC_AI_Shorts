@@ -5392,5 +5392,31 @@
     "published_at": "2026-12-21T11:01:50.814944+00:00",
     "duration_seconds": 54.1,
     "perf": {}
+  },
+  {
+    "date": "2026-12-21",
+    "bucket": "reality_capture",
+    "feature_fingerprint": "reality_capture:digital twin sync from iot sensors",
+    "title": "Stop Rebuilding Digital Twins Manually",
+    "title_variants": [
+      "Live Digital Twins via IoT and Point Clouds",
+      "Automate Digital Twin Sync with IoT Sensors"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Static laser scans leave your digital twins outdated the moment the crew leaves the site!",
+      "Regional engineering teams waste hundreds of hours manually updating structural models to match as-built conditions.",
+      "Instead, pipe real-time IoT sensor telemetry directly into your point cloud pipeline.",
+      "Using automated point cloud registration synced with live IoT feeds, structural deflection and thermal stress update continuously.",
+      "We cut asset update cycles from three weeks to real-time status.",
+      "Stop relying on lagging site walks.",
+      "Drop your current digital twin workflow in the comments and let us break down how to automate your sensor sync."
+    ],
+    "narration": "Static laser scans leave your digital twins outdated the moment the crew leaves the site! Static laser scans leave your digital twins outdated the moment the crew leaves the site! Regional engineering teams waste hundreds of hours manually updating structural models to match as-built conditions. Instead, pipe real-time IoT sensor telemetry directly into your point cloud pipeline. Using automated point cloud registration synced with live IoT feeds, structural deflection and thermal stress update continuously. We cut asset update cycles from three weeks to real-time status. Stop relying on lagging site walks. Drop your current digital twin workflow in the comments and let us break down how to automate your sensor sync.",
+    "video_id": "_-CSrzyhi-s",
+    "url": "https://youtu.be/_-CSrzyhi-s",
+    "published_at": "2026-12-21T22:42:53.228094+00:00",
+    "duration_seconds": 42.89,
+    "perf": {}
   }
 ]
