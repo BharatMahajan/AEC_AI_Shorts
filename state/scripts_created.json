@@ -5418,5 +5418,31 @@
     "published_at": "2026-12-21T22:42:53.228094+00:00",
     "duration_seconds": 42.89,
     "perf": {}
+  },
+  {
+    "date": "2026-12-22",
+    "bucket": "bim_authoring",
+    "feature_fingerprint": "bim_authoring:ai-assisted family creation",
+    "title": "Stop Building Custom Revit Families From Scratch",
+    "title_variants": [
+      "AI-Assisted Revit Family Creation Saves Hours",
+      "How to Generate Parametric Revit Families With AI"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Tired of spending your entire Tuesday building custom parametric Revit families from scratch?",
+      "Senior structural and MEP leads know the pain of nesting parameters, defining reference planes, and debugging formulas for complex fixtures.",
+      "Instead of manual modeling, use generative AI tools integrated into Revit or third-party assistants that parse manufacturer cutsheets and type catalogs.",
+      "You simply input your dimensional constraints and material specs, and the algorithm outputs a fully constrained, LOD 300 family with nested type parameters in under two minutes.",
+      "Teams using AI-assisted family generation report a seventy percent reduction in library-authoring hours, eliminating sluggish project kickoffs caused by missing components.",
+      "Stop wasting billable hours on geometry drafting.",
+      "Drop a comment below with your most painful family creation workflow and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "Tired of spending your entire Tuesday building custom parametric Revit families from scratch? Tired of spending your entire Tuesday building custom parametric Revit families from scratch? Senior structural and MEP leads know the pain of nesting parameters, defining reference planes, and debugging formulas for complex fixtures. Instead of manual modeling, use generative AI tools integrated into Revit or third-party assistants that parse manufacturer cutsheets and type catalogs. You simply input your dimensional constraints and material specs, and the algorithm outputs a fully constrained, LOD 300 family with nested type parameters in under two minutes. Teams using AI-assisted family generation report a seventy percent reduction in library-authoring hours, eliminating sluggish project kickoffs caused by missing components. Stop wasting billable hours on geometry drafting. Drop a comment below with your most painful family creation workflow and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "IvekFgyEZiE",
+    "url": "https://youtu.be/IvekFgyEZiE",
+    "published_at": "2026-12-22T10:39:31.254781+00:00",
+    "duration_seconds": 58.92,
+    "perf": {}
   }
 ]
