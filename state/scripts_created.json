@@ -5470,5 +5470,29 @@
     "published_at": "2026-12-22T20:57:29.295846+00:00",
     "duration_seconds": 54.05,
     "perf": {}
+  },
+  {
+    "date": "2026-12-23",
+    "bucket": "gis_planning",
+    "feature_fingerprint": "gis_planning:flood-risk modeling",
+    "title": "AI Flood-Risk Modeling in GIS",
+    "title_variants": [
+      "Stop Guessing Flood Plains with GIS",
+      "Real-Time Flood Modeling for Site Planners"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Traditional flood maps rely on historical data that fails to capture localized extreme weather events.",
+      "By integrating machine learning directly into your GIS workflows, you can run high-resolution hydrodynamic simulations in minutes instead of weeks.",
+      "This AI-driven approach models complex overland flow, variable rainfall intensity, and tidal surges simultaneously against your exact terrain mesh.",
+      "Engineers using this feature cut baseline flood assessment timelines by 70 percent while achieving centimeter-level inundation accuracy.",
+      "Drop your current hydraulic modeling bottlenecks in the comments, and subscribe for more advanced AEC tech breakdowns."
+    ],
+    "narration": "Traditional flood maps are missing your site's true hydraulic risks! Traditional flood maps rely on historical data that fails to capture localized extreme weather events. By integrating machine learning directly into your GIS workflows, you can run high-resolution hydrodynamic simulations in minutes instead of weeks. This AI-driven approach models complex overland flow, variable rainfall intensity, and tidal surges simultaneously against your exact terrain mesh. Engineers using this feature cut baseline flood assessment timelines by 70 percent while achieving centimeter-level inundation accuracy. Drop your current hydraulic modeling bottlenecks in the comments, and subscribe for more advanced AEC tech breakdowns.",
+    "video_id": "oTvKMEdvhYs",
+    "url": "https://youtu.be/oTvKMEdvhYs",
+    "published_at": "2026-12-23T10:40:39.176174+00:00",
+    "duration_seconds": 42.41,
+    "perf": {}
   }
 ]
