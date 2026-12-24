@@ -5519,5 +5519,29 @@
     "published_at": "2026-12-23T20:50:57.388648+00:00",
     "duration_seconds": 47.04,
     "perf": {}
+  },
+  {
+    "date": "2026-12-24",
+    "bucket": "structural",
+    "feature_fingerprint": "structural:generative steel framing",
+    "title": "Generative Steel Framing in Structural Analysis",
+    "title_variants": [
+      "Cut Steel Tonnage by 18% with Generative Framing",
+      "How AI Generates Optimal Steel Connections and Framing"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Are you still manually iterating steel framing layouts in your structural analysis software?",
+      "Advanced structural analysis tools now feature generative steel framing that automates member layout and connection typology based on finite element results.",
+      "Instead of running trial-and-error checks for unbraced length and combined bending-shear ratios, the engine simultaneously tests hundreds of beam-column configurations against AISC or Eurocode limits.",
+      "Engineers using this generative workflow report an eighteen percent reduction in total steel tonnage and cut design cycle times in half.",
+      "Drop your current design bottleneck in the comments and subscribe for more AEC tech workflows."
+    ],
+    "narration": "Are you still manually iterating steel framing layouts in your structural analysis software? Are you still manually iterating steel framing layouts in your structural analysis software? Advanced structural analysis tools now feature generative steel framing that automates member layout and connection typology based on finite element results. Instead of running trial-and-error checks for unbraced length and combined bending-shear ratios, the engine simultaneously tests hundreds of beam-column configurations against AISC or Eurocode limits. Engineers using this generative workflow report an eighteen percent reduction in total steel tonnage and cut design cycle times in half. Drop your current design bottleneck in the comments and subscribe for more AEC tech workflows.",
+    "video_id": "5UFxMPogC5E",
+    "url": "https://youtu.be/5UFxMPogC5E",
+    "published_at": "2026-12-24T10:49:07.557060+00:00",
+    "duration_seconds": 42.89,
+    "perf": {}
   }
 ]
