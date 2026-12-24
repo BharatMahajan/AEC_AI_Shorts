@@ -5543,5 +5543,32 @@
     "published_at": "2026-12-24T10:49:07.557060+00:00",
     "duration_seconds": 42.89,
     "perf": {}
+  },
+  {
+    "date": "2026-12-24",
+    "bucket": "docs_specs",
+    "feature_fingerprint": "docs_specs:llm rfi drafting and response",
+    "title": "Cut RFI Turnaround Times with LLM Drafts",
+    "title_variants": [
+      "How to Draft RFIs in Half the Time Using LLMs",
+      "Stop Writing RFIs from Scratch: LLM Drafting for Engineers"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Still spending hours digging through specs and previous submittals just to draft a single RFI?",
+      "For regional team leads and project consultants, responding to requests for information often eats up critical design hours.",
+      "Instead of starting from a blank page, use the RFI feature in your project management platform powered by domain-trained LLMs.",
+      "The model indexes your contract documents, structural specs, and past correspondence instantly.",
+      "It drafts a technically grounded response by citing specific section numbers and engineering standards in seconds.",
+      "Firms using this workflow report cutting average RFI turnaround time from forty-eight hours down to under ten.",
+      "Review the drafted response, verify the spec references, and hit send.",
+      "Drop a comment below on how many open RFIs your team is managing right now."
+    ],
+    "narration": "Still spending hours digging through specs and previous submittals just to draft a single RFI? Still spending hours digging through specs and previous submittals just to draft a single RFI? For regional team leads and project consultants, responding to requests for information often eats up critical design hours. Instead of starting from a blank page, use the RFI feature in your project management platform powered by domain-trained LLMs. The model indexes your contract documents, structural specs, and past correspondence instantly. It drafts a technically grounded response by citing specific section numbers and engineering standards in seconds. Firms using this workflow report cutting average RFI turnaround time from forty-eight hours down to under ten. Review the drafted response, verify the spec references, and hit send. Drop a comment below on how many open RFIs your team is managing right now.",
+    "video_id": "tmHVxBDB4bo",
+    "url": "https://youtu.be/tmHVxBDB4bo",
+    "published_at": "2026-12-24T20:46:34.145432+00:00",
+    "duration_seconds": 53.47,
+    "perf": {}
   }
 ]
