@@ -5570,5 +5570,30 @@
     "published_at": "2026-12-24T20:46:34.145432+00:00",
     "duration_seconds": 53.47,
     "perf": {}
+  },
+  {
+    "date": "2026-12-25",
+    "bucket": "structural",
+    "feature_fingerprint": "structural:ml-based load prediction",
+    "title": "ML-Based Load Prediction in Structural Analysis",
+    "title_variants": [
+      "Predict Dynamic Loads with Machine Learning",
+      "How ML Transforms Structural Load Forecasting"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "Practicing structural engineers know that traditional load combinations and wind-tunnel data can leave blind spots in complex geometry.",
+      "Modern structural analysis platforms now integrate machine learning-based load prediction models trained on decades of wind tunnel and seismic history.",
+      "Instead of running static equivalent lateral force procedures, these ML models predict dynamic pressure distributions across complex facade geometries in seconds.",
+      "In a recent tower design workflow, this approach cut iterative wind-load generation time by forty percent while matching wind-tunnel pressure coefficients within five percent.",
+      "Stop relying solely on simplified code-prescriptive envelopes for your complex geometries.",
+      "Test an ML-driven load prediction module in your structural analysis suite on your next high-rise project and drop your thoughts in the comments."
+    ],
+    "narration": "What if your structural analysis software could predict non-linear load paths before you even finish the FEA mesh? Practicing structural engineers know that traditional load combinations and wind-tunnel data can leave blind spots in complex geometry. Modern structural analysis platforms now integrate machine learning-based load prediction models trained on decades of wind tunnel and seismic history. Instead of running static equivalent lateral force procedures, these ML models predict dynamic pressure distributions across complex facade geometries in seconds. In a recent tower design workflow, this approach cut iterative wind-load generation time by forty percent while matching wind-tunnel pressure coefficients within five percent. Stop relying solely on simplified code-prescriptive envelopes for your complex geometries. Test an ML-driven load prediction module in your structural analysis suite on your next high-rise project and drop your thoughts in the comments.",
+    "video_id": "MjUGaD_ANNQ",
+    "url": "https://youtu.be/MjUGaD_ANNQ",
+    "published_at": "2026-12-25T10:58:02.965982+00:00",
+    "duration_seconds": 53.78,
+    "perf": {}
   }
 ]
