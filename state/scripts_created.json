@@ -5595,5 +5595,31 @@
     "published_at": "2026-12-25T10:58:02.965982+00:00",
     "duration_seconds": 53.78,
     "perf": {}
+  },
+  {
+    "date": "2026-12-25",
+    "bucket": "civil_infra",
+    "feature_fingerprint": "civil_infra:earthwork volume optimization",
+    "title": "Stop Bleeding Money on Mass Earthwork",
+    "title_variants": [
+      "Civil 3D Grading Optimization is a Cheat Code",
+      "Cut Earthwork Costs by 22 Percent"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Up to twenty percent of civil earthwork budget is routinely wasted on inefficient cut and fill balancing!",
+      "Senior civil estimators know that manual surface adjustments in corridor design take days and still leave massive haul imbalances.",
+      "Instead of guessing, use the Grading Optimization feature inside Autodesk Civil 3D.",
+      "It uses machine learning to run hundreds of grading iterations simultaneously against your geotechnical constraints, slope limits, and property boundaries.",
+      "In minutes, it calculates the absolute minimum mass haul configuration, reducing imported fill volumes by up to twenty-two percent on complex highway and site grading projects.",
+      "Stop relying on trial and error surface editing.",
+      "Drop your current earthwork balancing workflow in the comments and let us know how long it takes you."
+    ],
+    "narration": "Up to twenty percent of civil earthwork budget is routinely wasted on inefficient cut and fill balancing! Up to twenty percent of civil earthwork budget is routinely wasted on inefficient cut and fill balancing! Senior civil estimators know that manual surface adjustments in corridor design take days and still leave massive haul imbalances. Instead of guessing, use the Grading Optimization feature inside Autodesk Civil 3D. It uses machine learning to run hundreds of grading iterations simultaneously against your geotechnical constraints, slope limits, and property boundaries. In minutes, it calculates the absolute minimum mass haul configuration, reducing imported fill volumes by up to twenty-two percent on complex highway and site grading projects. Stop relying on trial and error surface editing. Drop your current earthwork balancing workflow in the comments and let us know how long it takes you.",
+    "video_id": "9dTT-TJaSfA",
+    "url": "https://youtu.be/9dTT-TJaSfA",
+    "published_at": "2026-12-25T20:45:33.624826+00:00",
+    "duration_seconds": 52.44,
+    "perf": {}
   }
 ]
