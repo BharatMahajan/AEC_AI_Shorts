@@ -5647,5 +5647,31 @@
     "published_at": "2026-12-26T10:29:55.700142+00:00",
     "duration_seconds": 50.26,
     "perf": {}
+  },
+  {
+    "date": "2026-12-26",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:ai command suggestions",
+    "title": "AutoCAD AI Command Suggestions",
+    "title_variants": [
+      "Stop Hunting for AutoCAD Commands",
+      "How AutoCAD AI Predicts Your Next Command"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your CAD software actually knew what command you needed before you typed it?",
+      "For years, senior structural engineers and regional leads have wasted keystrokes hunting through ribbon menus and nested sub-layers.",
+      "AutoCAD now features built-in AI command suggestions that analyze your drawing patterns and usage history in real time.",
+      "As you modify floor plans or detail structural connections, the engine predicts your next logical action and surfaces it directly at your cursor.",
+      "This cuts down keystrokes by up to thirty percent during heavy production drafting.",
+      "That is hours saved per project team every single week.",
+      "Test this in your next design review and drop a comment on your biggest drafting bottleneck below."
+    ],
+    "narration": "What if your CAD software actually knew what command you needed before you typed it? What if your CAD software actually knew what command you needed before you typed it? For years, senior structural engineers and regional leads have wasted keystrokes hunting through ribbon menus and nested sub-layers. AutoCAD now features built-in AI command suggestions that analyze your drawing patterns and usage history in real time. As you modify floor plans or detail structural connections, the engine predicts your next logical action and surfaces it directly at your cursor. This cuts down keystrokes by up to thirty percent during heavy production drafting. That is hours saved per project team every single week. Test this in your next design review and drop a comment on your biggest drafting bottleneck below.",
+    "video_id": "udUlQz1iQrA",
+    "url": "https://youtu.be/udUlQz1iQrA",
+    "published_at": "2026-12-26T19:33:11.707166+00:00",
+    "duration_seconds": 46.18,
+    "perf": {}
   }
 ]
