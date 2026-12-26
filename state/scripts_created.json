@@ -5621,5 +5621,31 @@
     "published_at": "2026-12-25T20:45:33.624826+00:00",
     "duration_seconds": 52.44,
     "perf": {}
+  },
+  {
+    "date": "2026-12-26",
+    "bucket": "reality_capture",
+    "feature_fingerprint": "reality_capture:automated scan-to-bim from point clouds",
+    "title": "Automated Scan-to-BIM: Point Clouds to Revit",
+    "title_variants": [
+      "Stop Modeling Point Clouds Manually",
+      "AI Scan-to-BIM Workflow for Engineers"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Manual point cloud modeling is wasting hundreds of engineering hours every single project!",
+      "Instead of tracing millions of laser scan points by hand, let machine learning handle the heavy lifting.",
+      "Using AI-driven feature extraction inside your point cloud processing software, raw LiDAR data is automatically segmented.",
+      "The algorithms identify structural columns, steel beams, and MEP pipes, converting disorganized voxels into parametric BIM elements.",
+      "You simply review the classified geometry and export directly to Revit.",
+      "This cuts as-built modeling time by up to seventy percent while maintaining precise millimeter tolerances.",
+      "Drop a comment with your current as-built workflow bottleneck and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "Manual point cloud modeling is wasting hundreds of engineering hours every single project! Manual point cloud modeling is wasting hundreds of engineering hours every single project! Instead of tracing millions of laser scan points by hand, let machine learning handle the heavy lifting. Using AI-driven feature extraction inside your point cloud processing software, raw LiDAR data is automatically segmented. The algorithms identify structural columns, steel beams, and MEP pipes, converting disorganized voxels into parametric BIM elements. You simply review the classified geometry and export directly to Revit. This cuts as-built modeling time by up to seventy percent while maintaining precise millimeter tolerances. Drop a comment with your current as-built workflow bottleneck and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "Xr72N-IMEUQ",
+    "url": "https://youtu.be/Xr72N-IMEUQ",
+    "published_at": "2026-12-26T10:29:55.700142+00:00",
+    "duration_seconds": 50.26,
+    "perf": {}
   }
 ]
