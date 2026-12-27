@@ -5673,5 +5673,30 @@
     "published_at": "2026-12-26T19:33:11.707166+00:00",
     "duration_seconds": 46.18,
     "perf": {}
+  },
+  {
+    "date": "2026-12-27",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:autonomous layout robots",
+    "title": "Stop Stringing Chokelines By Hand",
+    "title_variants": [
+      "Autonomous Layout Robots Cut Rework",
+      "BIM to Site With Computer Vision Layout"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Did you know manual layout errors cost commercial contractors up to thirty percent of their total rework budget?",
+      "Instead of wasting hours pulling tape and snapping chalk lines for complex interior partitions, site teams now deploy autonomous layout robots driven by computer vision.",
+      "These ground units ingest your exact BIM data and project coordinates directly.",
+      "Using onboard lidar and optical tracking, they project wall intersections, MEP penetrations, and anchor points onto the concrete slab with millimeter accuracy.",
+      "This workflow slashes layout time by up to eighty percent while eliminating human transposition mistakes.",
+      "Drop a comment with your current layout tolerance challenges to get our technical integration guide."
+    ],
+    "narration": "Did you know manual layout errors cost commercial contractors up to thirty percent of their total rework budget? Did you know manual layout errors cost commercial contractors up to thirty percent of their total rework budget? Instead of wasting hours pulling tape and snapping chalk lines for complex interior partitions, site teams now deploy autonomous layout robots driven by computer vision. These ground units ingest your exact BIM data and project coordinates directly. Using onboard lidar and optical tracking, they project wall intersections, MEP penetrations, and anchor points onto the concrete slab with millimeter accuracy. This workflow slashes layout time by up to eighty percent while eliminating human transposition mistakes. Drop a comment with your current layout tolerance challenges to get our technical integration guide.",
+    "video_id": "EPW9EuDpMGQ",
+    "url": "https://youtu.be/EPW9EuDpMGQ",
+    "published_at": "2026-12-27T10:38:44.601087+00:00",
+    "duration_seconds": 47.47,
+    "perf": {}
   }
 ]
