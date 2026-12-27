@@ -5698,5 +5698,30 @@
     "published_at": "2026-12-27T10:38:44.601087+00:00",
     "duration_seconds": 47.47,
     "perf": {}
+  },
+  {
+    "date": "2026-12-27",
+    "bucket": "project_controls",
+    "feature_fingerprint": "project_controls:predictive cost overrun detection",
+    "title": "Stop Cost Overruns Before They Hit Your Schedule",
+    "title_variants": [
+      "Predictive Cost Overruns in Primavera P6",
+      "How AI Catches Budget Overruns Early"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Eighty-two percent of mega-projects blow past their budgets because project controls teams rely on lagging indicators!",
+      "Instead of waiting for monthly earned value reports, you can integrate predictive cost overrun detection directly into Oracle Primavera P6.",
+      "Machine learning models ingest historical change orders, labor productivity rates, and current daily logs to flag cost variance spikes weeks before they impact the critical path.",
+      "In a recent highway expansion, this predictive analytics layer identified a material escalation trend early, preserving a four-hundred-thousand-dollar contingency margin.",
+      "Stop reacting to sunk costs and start forecasting cash flow exposure accurately.",
+      "Drop a comment with your current scheduling tool and subscribe for more AEC tech workflows."
+    ],
+    "narration": "Eighty-two percent of mega-projects blow past their budgets because project controls teams rely on lagging indicators! Eighty-two percent of mega-projects blow past their budgets because project controls teams rely on lagging indicators! Instead of waiting for monthly earned value reports, you can integrate predictive cost overrun detection directly into Oracle Primavera P6. Machine learning models ingest historical change orders, labor productivity rates, and current daily logs to flag cost variance spikes weeks before they impact the critical path. In a recent highway expansion, this predictive analytics layer identified a material escalation trend early, preserving a four-hundred-thousand-dollar contingency margin. Stop reacting to sunk costs and start forecasting cash flow exposure accurately. Drop a comment with your current scheduling tool and subscribe for more AEC tech workflows.",
+    "video_id": "ql4FgGsbtFM",
+    "url": "https://youtu.be/ql4FgGsbtFM",
+    "published_at": "2026-12-27T19:56:34.179774+00:00",
+    "duration_seconds": 52.2,
+    "perf": {}
   }
 ]
