@@ -5723,5 +5723,31 @@
     "published_at": "2026-12-27T19:56:34.179774+00:00",
     "duration_seconds": 52.2,
     "perf": {}
+  },
+  {
+    "date": "2026-12-28",
+    "bucket": "site_ops",
+    "feature_fingerprint": "site_ops:equipment-utilization tracking",
+    "title": "Stop Guessing Heavy Equipment Utilization Rates",
+    "title_variants": [
+      "Tracking Heavy Equipment Utilization with Computer Vision",
+      "How to Audit Site Equipment Utilization Accurately"
+    ],
+    "hook_style": "question",
+    "script_lines": [
+      "Are your excavators actually running or just idling on site?",
+      "Many project managers rely on operator daily logs or telemetry data that misses actual cycle times and bucket-loading efficiency.",
+      "Instead, implement computer vision feeding into your site logistics platform.",
+      "The algorithm analyzes feed from tower cameras to track idle time versus active excavation and material hauling across the earthworks spread.",
+      "Engineers using this automated tracking typically uncover a fifteen percent boost in productive operating hours within the first month by reallocating underutilized machines.",
+      "Stop letting idle equipment drain your heavy civil contingency budget.",
+      "Drop a comment with your current fleet tracking method."
+    ],
+    "narration": "Are your excavators actually running or just idling on site? Are your excavators actually running or just idling on site? Many project managers rely on operator daily logs or telemetry data that misses actual cycle times and bucket-loading efficiency. Instead, implement computer vision feeding into your site logistics platform. The algorithm analyzes feed from tower cameras to track idle time versus active excavation and material hauling across the earthworks spread. Engineers using this automated tracking typically uncover a fifteen percent boost in productive operating hours within the first month by reallocating underutilized machines. Stop letting idle equipment drain your heavy civil contingency budget. Drop a comment with your current fleet tracking method.",
+    "video_id": "UAJ_WI1lD9I",
+    "url": "https://youtu.be/UAJ_WI1lD9I",
+    "published_at": "2026-12-28T12:07:58.563255+00:00",
+    "duration_seconds": 45.02,
+    "perf": {}
   }
 ]
