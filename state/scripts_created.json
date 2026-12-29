@@ -5749,5 +5749,30 @@
     "published_at": "2026-12-28T12:07:58.563255+00:00",
     "duration_seconds": 45.02,
     "perf": {}
+  },
+  {
+    "date": "2026-12-29",
+    "bucket": "docs_specs",
+    "feature_fingerprint": "docs_specs:drawing-to-text extraction",
+    "title": "Stop Tracing Details: AI Drawing-to-Text Extraction in RFI",
+    "title_variants": [
+      "Extract Drawing Specs Instantly with RFI AI",
+      "How RFI Converts CAD Details to Structured Text"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your PDFs could write their own spec logs?",
+      "Senior engineers waste up to twenty percent of their week manually cross-referencing structural details from PDF sheet sets into project management logs.",
+      "The RFI platform now uses advanced drawing-to-text extraction to parse vector linework and raster schedules directly into structured metadata.",
+      "When a detail callout references a specific rebar schedule, the AI extracts the exact bar mark, size, and spacing into an actionable database item.",
+      "This cuts spec extraction time by seventy percent and eliminates transcription errors between consultant drawings and your master register.",
+      "Test drawing-to-text extraction on your next concrete package and drop your current workflow bottlenecks in the comments."
+    ],
+    "narration": "What if your PDFs could write their own spec logs? What if your PDFs could write their own spec logs? Senior engineers waste up to twenty percent of their week manually cross-referencing structural details from PDF sheet sets into project management logs. The RFI platform now uses advanced drawing-to-text extraction to parse vector linework and raster schedules directly into structured metadata. When a detail callout references a specific rebar schedule, the AI extracts the exact bar mark, size, and spacing into an actionable database item. This cuts spec extraction time by seventy percent and eliminates transcription errors between consultant drawings and your master register. Test drawing-to-text extraction on your next concrete package and drop your current workflow bottlenecks in the comments.",
+    "video_id": "TiB8f6hVKek",
+    "url": "https://youtu.be/TiB8f6hVKek",
+    "published_at": "2026-12-29T00:16:47.837364+00:00",
+    "duration_seconds": 46.58,
+    "perf": {}
   }
 ]
