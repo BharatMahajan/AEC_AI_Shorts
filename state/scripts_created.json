@@ -5774,5 +5774,30 @@
     "published_at": "2026-12-29T00:16:47.837364+00:00",
     "duration_seconds": 46.58,
     "perf": {}
+  },
+  {
+    "date": "2026-12-29",
+    "bucket": "bim_authoring",
+    "feature_fingerprint": "bim_authoring:generative floorplate layout",
+    "title": "Stop Drawing Floorplates Manually in Revit",
+    "title_variants": [
+      "Generative Floorplates Cut Design Time in Half",
+      "How to Automate Revit Floorplate Layouts"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Seventy percent of early-stage schematic design is wasted on repetitive core-and-shell iteration!",
+      "If your team is still manually blocking out net-to-gross ratios in Revit, you are losing billable hours to brute-force geometry.",
+      "Autodesk Revit now features generative floorplate layout tools that instantly synthesize thousands of architectural options based on your exact spatial constraints.",
+      "Instead of drawing walls and corridors by hand, you input core locations, structural grids, daylighting targets, and programmatic adjacencies.",
+      "The algorithm evaluates structural efficiency and circulation metrics in real time, cutting preliminary layout cycles from weeks down to hours.",
+      "Stop pushing lines around. Test your next design option in Revit using generative layout, and drop your schematic turnaround time by forty percent today."
+    ],
+    "narration": "Seventy percent of early-stage schematic design is wasted on repetitive core-and-shell iteration! Seventy percent of early-stage schematic design is wasted on repetitive core-and-shell iteration! If your team is still manually blocking out net-to-gross ratios in Revit, you are losing billable hours to brute-force geometry. Autodesk Revit now features generative floorplate layout tools that instantly synthesize thousands of architectural options based on your exact spatial constraints. Instead of drawing walls and corridors by hand, you input core locations, structural grids, daylighting targets, and programmatic adjacencies. The algorithm evaluates structural efficiency and circulation metrics in real time, cutting preliminary layout cycles from weeks down to hours. Stop pushing lines around. Test your next design option in Revit using generative layout, and drop your schematic turnaround time by forty percent today.",
+    "video_id": "bJaX2H-tYTM",
+    "url": "https://youtu.be/bJaX2H-tYTM",
+    "published_at": "2026-12-29T11:29:45.294535+00:00",
+    "duration_seconds": 52.94,
+    "perf": {}
   }
 ]
