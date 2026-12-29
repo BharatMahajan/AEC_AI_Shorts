@@ -5799,5 +5799,32 @@
     "published_at": "2026-12-29T11:29:45.294535+00:00",
     "duration_seconds": 52.94,
     "perf": {}
+  },
+  {
+    "date": "2026-12-29",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:markup assist for digitizing redlines",
+    "title": "Stop Tracing Redlines Manually in AutoCAD",
+    "title_variants": [
+      "AutoCAD Markup Assist Saves Hours on Redlines",
+      "Digitize PDF Redlines Instantly in AutoCAD"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Still manually interpreting handwritten markups and redrawing lines over your CAD sheets?",
+      "Every week, senior engineers waste hours deciphering field notes and scaling PDF redlines back into AutoCAD.",
+      "AutoCAD Markup Assist changes that by using machine learning to read both paper scans and PDF markups.",
+      "It instantly recognizes text, leader lines, and revision clouds, bringing them into a isolated markup layer.",
+      "Crucially, it maps text directly to existing MText objects so you can insert or update notes with a single click.",
+      "For geometry, it snaps imported redline vectors directly to your drawing grid with zero manual scaling.",
+      "Teams cutting over five hundred sheets a month report a seventy percent reduction in sheet revision cycles.",
+      "Stop tracing and start reviewing. Test Markup Assist on your next drawing set today."
+    ],
+    "narration": "Still manually interpreting handwritten markups and redrawing lines over your CAD sheets? Still manually interpreting handwritten markups and redrawing lines over your CAD sheets? Every week, senior engineers waste hours deciphering field notes and scaling PDF redlines back into AutoCAD. AutoCAD Markup Assist changes that by using machine learning to read both paper scans and PDF markups. It instantly recognizes text, leader lines, and revision clouds, bringing them into a isolated markup layer. Crucially, it maps text directly to existing MText objects so you can insert or update notes with a single click. For geometry, it snaps imported redline vectors directly to your drawing grid with zero manual scaling. Teams cutting over five hundred sheets a month report a seventy percent reduction in sheet revision cycles. Stop tracing and start reviewing. Test Markup Assist on your next drawing set today.",
+    "video_id": "1uZREaJ6wlQ",
+    "url": "https://youtu.be/1uZREaJ6wlQ",
+    "published_at": "2026-12-29T21:54:54.830114+00:00",
+    "duration_seconds": 56.35,
+    "perf": {}
   }
 ]
