@@ -5826,5 +5826,30 @@
     "published_at": "2026-12-29T21:54:54.830114+00:00",
     "duration_seconds": 56.35,
     "perf": {}
+  },
+  {
+    "date": "2026-12-30",
+    "bucket": "gis_planning",
+    "feature_fingerprint": "gis_planning:ai site-suitability analysis",
+    "title": "AI Site-Suitability Analysis in GIS",
+    "title_variants": [
+      "Stop Guessing Site Constraints",
+      "Automate GIS Site-Suitability Analysis"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Traditional site constraint mapping is missing hidden constructability risks!",
+      "Modern GIS platforms now run AI site-suitability analysis to ingest topographic, geotechnical, and zoning datasets simultaneously.",
+      "Instead of manually overlaying layers, machine learning models weigh slope stability, soil bearing capacity, and environmental buffers against your programmatic footprint in seconds.",
+      "For regional team leads, this reduces preliminary feasibility cycles from three weeks down to forty-eight hours.",
+      "It surfaces utility tie-in bottlenecks before you ever acquire the parcel.",
+      "Drop your current feasibility workflow timeline in the comments and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "Traditional site constraint mapping is missing hidden constructability risks! Traditional site constraint mapping is missing hidden constructability risks! Modern GIS platforms now run AI site-suitability analysis to ingest topographic, geotechnical, and zoning datasets simultaneously. Instead of manually overlaying layers, machine learning models weigh slope stability, soil bearing capacity, and environmental buffers against your programmatic footprint in seconds. For regional team leads, this reduces preliminary feasibility cycles from three weeks down to forty-eight hours. It surfaces utility tie-in bottlenecks before you ever acquire the parcel. Drop your current feasibility workflow timeline in the comments and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "8NbCtIejWh0",
+    "url": "https://youtu.be/8NbCtIejWh0",
+    "published_at": "2026-12-30T11:05:45.267289+00:00",
+    "duration_seconds": 46.66,
+    "perf": {}
   }
 ]
