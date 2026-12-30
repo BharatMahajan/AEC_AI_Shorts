@@ -5851,5 +5851,31 @@
     "published_at": "2026-12-30T11:05:45.267289+00:00",
     "duration_seconds": 46.66,
     "perf": {}
+  },
+  {
+    "date": "2026-12-30",
+    "bucket": "transport",
+    "feature_fingerprint": "transport:ml traffic flow prediction",
+    "title": "Stop Guessing Peak Hour VMTs in Civil Design",
+    "title_variants": [
+      "Stop Guessing Peak Hour VMTs in Civil Design",
+      "ML Traffic Flow Prediction for Arterial Design"
+    ],
+    "hook_style": "bold_claim",
+    "script_lines": [
+      "Traditional four-step travel demand models are failing your arterial corridor designs!",
+      "As civil engineers, we keep sizing intersections using static peak-hour counts that miss dynamic queuing bottlenecks.",
+      "Instead, deploy machine learning traffic flow prediction tools within your traffic modeling suite.",
+      "These neural networks ingest loop-detector data, cellular mobility logs, and transit feeds to simulate 24-hour micro-simulation speeds at scale.",
+      "You get a continuous, calibrated congestion heat map rather than a guess at AM and PM peaks.",
+      "One regional team cut their signal optimization iteration time by forty percent on a major urban interchange.",
+      "Stop designing for yesterday's traffic. Test this workflow on your next corridor study and drop your current software stack in the comments."
+    ],
+    "narration": "Traditional four-step travel demand models are failing your arterial corridor designs! Traditional four-step travel demand models are failing your arterial corridor designs! As civil engineers, we keep sizing intersections using static peak-hour counts that miss dynamic queuing bottlenecks. Instead, deploy machine learning traffic flow prediction tools within your traffic modeling suite. These neural networks ingest loop-detector data, cellular mobility logs, and transit feeds to simulate 24-hour micro-simulation speeds at scale. You get a continuous, calibrated congestion heat map rather than a guess at AM and PM peaks. One regional team cut their signal optimization iteration time by forty percent on a major urban interchange. Stop designing for yesterday's traffic. Test this workflow on your next corridor study and drop your current software stack in the comments.",
+    "video_id": "QJxgaLYeDxA",
+    "url": "https://youtu.be/QJxgaLYeDxA",
+    "published_at": "2026-12-30T21:32:57.009109+00:00",
+    "duration_seconds": 52.34,
+    "perf": {}
   }
 ]
