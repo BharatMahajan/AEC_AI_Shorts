@@ -5903,5 +5903,33 @@
     "published_at": "2026-12-31T11:26:50.104300+00:00",
     "duration_seconds": 55.94,
     "perf": {}
+  },
+  {
+    "date": "2026-12-31",
+    "bucket": "cad",
+    "feature_fingerprint": "cad:smart blocks placement prediction",
+    "title": "Stop Placing CAD Blocks Manually",
+    "title_variants": [
+      "AutoCAD Smart Blocks Will Save Your Drafters",
+      "Cut CAD Drafting Time with Placement Prediction"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Engineers waste up to thirty percent of their billable hours manually inserting repeated CAD details!",
+      "That is nearly a third of your production budget lost to repetitive clicks and rotations.",
+      "AutoCAD changes this with the Smart Blocks placement prediction feature.",
+      "Instead of searching libraries and referencing sheets, the underlying machine learning model analyzes your existing geometry.",
+      "It learns your insertion habits from prior placements in the drawing.",
+      "When you select a standard diffuser, valve, or detail, AutoCAD automatically predicts the next likely location and rotation based on historical context.",
+      "Teams using this feature report a massive eighty percent reduction in keystrokes and manual insertions.",
+      "Stop wasting hours on drafting busywork.",
+      "Drop your current CAD workflow speed in the comments, and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "Engineers waste up to thirty percent of their billable hours manually inserting repeated CAD details! Engineers waste up to thirty percent of their billable hours manually inserting repeated CAD details! That is nearly a third of your production budget lost to repetitive clicks and rotations. AutoCAD changes this with the Smart Blocks placement prediction feature. Instead of searching libraries and referencing sheets, the underlying machine learning model analyzes your existing geometry. It learns your insertion habits from prior placements in the drawing. When you select a standard diffuser, valve, or detail, AutoCAD automatically predicts the next likely location and rotation based on historical context. Teams using this feature report a massive eighty percent reduction in keystrokes and manual insertions. Stop wasting hours on drafting busywork. Drop your current CAD workflow speed in the comments, and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "bPU3-pBnaIY",
+    "url": "https://youtu.be/bPU3-pBnaIY",
+    "published_at": "2026-12-31T21:29:19.747018+00:00",
+    "duration_seconds": 57.34,
+    "perf": {}
   }
 ]
