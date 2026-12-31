@@ -5877,5 +5877,31 @@
     "published_at": "2026-12-30T21:32:57.009109+00:00",
     "duration_seconds": 52.34,
     "perf": {}
+  },
+  {
+    "date": "2026-12-31",
+    "bucket": "transport",
+    "feature_fingerprint": "transport:ai signal-timing optimization",
+    "title": "Stop Guessing Signal Timings in Traffic Modeling",
+    "title_variants": [
+      "Fix Gridlock With AI Signal Timing Optimization",
+      "Real-Time Traffic Modeling Optimization for Transport Engineers"
+    ],
+    "hook_style": "pain_point",
+    "script_lines": [
+      "Still manually adjusting intersection phase splits in Synchro while gridlock backs up your arterial corridors?",
+      "Transport leads, stop relying on static peak-hour turning movement counts that are outdated before the ink dries.",
+      "Instead, deploy AI signal-timing optimization within advanced traffic modeling platforms like PTV Vissim coupled with deep reinforcement learning.",
+      "These algorithms ingest real-time loop detector and camera feeds, continuously recalculating offset, cycle lengths, and green splits across entire corridors.",
+      "In a recent downtown deployment, dynamic AI signal optimization reduced average commuter delay by eighteen percent and cut idling emissions significantly.",
+      "Stop using static timing plans for dynamic traffic demand.",
+      "Drop your current corridor modeling workflow in the comments and let us discuss how to integrate adaptive reinforcement learning."
+    ],
+    "narration": "Still manually adjusting intersection phase splits in Synchro while gridlock backs up your arterial corridors? Still manually adjusting intersection phase splits in Synchro while gridlock backs up your arterial corridors? Transport leads, stop relying on static peak-hour turning movement counts that are outdated before the ink dries. Instead, deploy AI signal-timing optimization within advanced traffic modeling platforms like PTV Vissim coupled with deep reinforcement learning. These algorithms ingest real-time loop detector and camera feeds, continuously recalculating offset, cycle lengths, and green splits across entire corridors. In a recent downtown deployment, dynamic AI signal optimization reduced average commuter delay by eighteen percent and cut idling emissions significantly. Stop using static timing plans for dynamic traffic demand. Drop your current corridor modeling workflow in the comments and let us discuss how to integrate adaptive reinforcement learning.",
+    "video_id": "2saTb6Gs_jw",
+    "url": "https://youtu.be/2saTb6Gs_jw",
+    "published_at": "2026-12-31T11:26:50.104300+00:00",
+    "duration_seconds": 55.94,
+    "perf": {}
   }
 ]
