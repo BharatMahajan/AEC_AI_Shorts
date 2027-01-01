@@ -5931,5 +5931,31 @@
     "published_at": "2026-12-31T21:29:19.747018+00:00",
     "duration_seconds": 57.34,
     "perf": {}
+  },
+  {
+    "date": "2027-01-01",
+    "bucket": "mep",
+    "feature_fingerprint": "mep:ml energy-use prediction",
+    "title": "Predicting MEP Energy Loads with Machine Learning",
+    "title_variants": [
+      "How ML Energy Prediction Changes MEP Design",
+      "Stop Guessing HVAC Loads with ML Simulation"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your MEP routing models could predict annual energy use before you even size the chillers?",
+      "Traditional load calculations rely on static ASHRAE safety factors, leading to severely oversized HVAC equipment and wasted operational carbon.",
+      "Using machine learning energy-use prediction built directly into tools like MEP routing software, engineers can ingest real-time weather files, thermal mass data, and occupancy profiles.",
+      "The algorithm runs thousands of hourly simulation permutations against your spatial layout in seconds.",
+      "Teams are seeing up to eighteen percent reductions in peak cooling loads and a twenty-five percent drop in ductwork static pressure losses.",
+      "Stop over-engineering your systems with guesswork.",
+      "Drop your current energy modeling workflow in the comments and let us know what tool you use."
+    ],
+    "narration": "What if your MEP routing models could predict annual energy use before you even size the chillers? What if your MEP routing models could predict annual energy use before you even size the chillers? Traditional load calculations rely on static ASHRAE safety factors, leading to severely oversized HVAC equipment and wasted operational carbon. Using machine learning energy-use prediction built directly into tools like MEP routing software, engineers can ingest real-time weather files, thermal mass data, and occupancy profiles. The algorithm runs thousands of hourly simulation permutations against your spatial layout in seconds. Teams are seeing up to eighteen percent reductions in peak cooling loads and a twenty-five percent drop in ductwork static pressure losses. Stop over-engineering your systems with guesswork. Drop your current energy modeling workflow in the comments and let us know what tool you use.",
+    "video_id": "6zb8o-nwK3A",
+    "url": "https://youtu.be/6zb8o-nwK3A",
+    "published_at": "2027-01-01T11:39:25.112380+00:00",
+    "duration_seconds": 53.69,
+    "perf": {}
   }
 ]
