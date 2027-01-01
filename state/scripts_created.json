@@ -5957,5 +5957,30 @@
     "published_at": "2027-01-01T11:39:25.112380+00:00",
     "duration_seconds": 53.69,
     "perf": {}
+  },
+  {
+    "date": "2027-01-01",
+    "bucket": "docs_specs",
+    "feature_fingerprint": "docs_specs:spec compliance checking",
+    "title": "Automated Spec Compliance Checking",
+    "title_variants": [
+      "Stop Missing Spec Violations",
+      "AI Spec Checking for Engineers"
+    ],
+    "hook_style": "shocking_stat",
+    "script_lines": [
+      "Did you know that forty percent of construction litigation stems from overlooked specification non-compliance?",
+      "As a lead engineer, manual cross-referencing between submittals and complex project specs drains hours and invites costly liability.",
+      "Modern platforms like RFI now feature automated spec compliance checking, using vector embeddings to parse thousands of pages of division specifications instantly.",
+      "When a contractor submits equipment data, the tool flags deviations from your baseline requirements down to specific paragraph numbers.",
+      "In recent pilot deployments, this automated validation cut spec review cycles by seventy percent while eliminating missed non-compliance items.",
+      "Drop your current spec review bottlenecks in the comments, and subscribe for more technical AEC automation workflows."
+    ],
+    "narration": "Did you know that forty percent of construction litigation stems from overlooked specification non-compliance? Did you know that forty percent of construction litigation stems from overlooked specification non-compliance? As a lead engineer, manual cross-referencing between submittals and complex project specs drains hours and invites costly liability. Modern platforms like RFI now feature automated spec compliance checking, using vector embeddings to parse thousands of pages of division specifications instantly. When a contractor submits equipment data, the tool flags deviations from your baseline requirements down to specific paragraph numbers. In recent pilot deployments, this automated validation cut spec review cycles by seventy percent while eliminating missed non-compliance items. Drop your current spec review bottlenecks in the comments, and subscribe for more technical AEC automation workflows.",
+    "video_id": "US5Ty8Ajh5k",
+    "url": "https://youtu.be/US5Ty8Ajh5k",
+    "published_at": "2027-01-01T21:46:32.354660+00:00",
+    "duration_seconds": 51.34,
+    "perf": {}
   }
 ]
