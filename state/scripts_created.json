@@ -5982,5 +5982,31 @@
     "published_at": "2027-01-01T21:46:32.354660+00:00",
     "duration_seconds": 51.34,
     "perf": {}
+  },
+  {
+    "date": "2027-01-02",
+    "bucket": "bim_authoring",
+    "feature_fingerprint": "bim_authoring:early-stage massing with forma",
+    "title": "Forma to Revit Massing Workflow",
+    "title_variants": [
+      "Stop Modeling Early Massing Manually",
+      "Instant Forma-to-Revit Conceptual Design"
+    ],
+    "hook_style": "future_tease",
+    "script_lines": [
+      "What if your early-stage massing studies calculated operational carbon and microclimate impacts in real-time before you ever touched Revit?",
+      "Architects and regional team leads spend weeks iterating on conceptual site options, manually testing solar radiation, wind patterns, and programmatic mix.",
+      "Autodesk Forma completely shifts this workflow by using predictive AI to evaluate hundreds of site variations instantly.",
+      "You test setbacks, density, and height limits while the engine runs concurrent microclimate and daylighting analyses directly in the browser.",
+      "Once you lock down the optimal scheme, the native Forma-to-Revit extension pushes that geometry right into your authoring environment with all analytical data intact.",
+      "Teams are cutting conceptual design iteration time by forty percent while making data-backed massing decisions on day one.",
+      "Drop a comment with your current conceptual workflow bottlenecks, and subscribe for more technical AEC automation breakdowns."
+    ],
+    "narration": "What if your early-stage massing studies calculated operational carbon and microclimate impacts in real-time before you ever touched Revit? What if your early-stage massing studies calculated operational carbon and microclimate impacts in real-time before you ever touched Revit? Architects and regional team leads spend weeks iterating on conceptual site options, manually testing solar radiation, wind patterns, and programmatic mix. Autodesk Forma completely shifts this workflow by using predictive AI to evaluate hundreds of site variations instantly. You test setbacks, density, and height limits while the engine runs concurrent microclimate and daylighting analyses directly in the browser. Once you lock down the optimal scheme, the native Forma-to-Revit extension pushes that geometry right into your authoring environment with all analytical data intact. Teams are cutting conceptual design iteration time by forty percent while making data-backed massing decisions on day one. Drop a comment with your current conceptual workflow bottlenecks, and subscribe for more technical AEC automation breakdowns.",
+    "video_id": "cDptijvAVeE",
+    "url": "https://youtu.be/cDptijvAVeE",
+    "published_at": "2027-01-02T10:43:37.675814+00:00",
+    "duration_seconds": 62.35,
+    "perf": {}
   }
 ]
